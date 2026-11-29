@@ -1,6 +1,6 @@
 {
-  "date_label": "Sat 28 Nov",
-  "updated": "16:41 EAT, Sat 28 Nov 2026",
+  "date_label": "Sun 29 Nov",
+  "updated": "14:01 EAT, Sun 29 Nov 2026",
   "count": 9,
   "items": [
     {
@@ -25,11 +25,11 @@
       "age": "Fri 14:32"
     },
     {
-      "title": "Payaza settles ₦88.94 billion commercial paper obligation with investors",
-      "source": "The Condia",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tejdqZEZVTmlDb0RBTEw2NkpSVkFOVGRDeWFXeXMwX3NHb1BpODlzSmJUU2hDSF84RmM3ZDdiMUNMY0E1TVJueVdJQlRfQ3ZvSDVpSERDeThhdkFUR0dlU29kNEZFclk?oc=5",
+      "title": "Nigeria’s Payaza acquires Ghana’s Seesail to bring commerce tools, finance to Africa’s small businesses",
+      "source": "Disrupt Africa",
+      "link": "https://disruptafrica.com/2026/11/27/nigerias-payaza-acquires-ghanas-seesail-to-bring-commerce-tools-finance-to-africas-small-businesses/?utm_source=rss&utm_medium=rss&utm_campaign=nigerias-payaza-acquires-ghanas-seesail-to-bring-commerce-tools-finance-to-africas-small-businesses",
       "region": "africa",
-      "age": "Fri 14:02"
+      "age": "Fri 12:00"
     },
     {
       "title": "Nigeria, Togo seek investors for $50 million data park project",
@@ -67,7 +67,7 @@
       "age": "Mon 15:00"
     }
   ],
-  "digest": "• A VC’s Quest To Fix The Massive Blind Spot In The Middle Of African Tech’s Debt Boom — WeeTracker\n• Payaza Enters Kenya After Repaying Sh8.5 Billion to Nigerian Investors — TechMoran\n• Nigerian Fintech Payaza Acquires Ghanaian Commerce Startup Seesail Technologies — WeeTracker\n• Payaza settles ₦88.94 billion commercial paper obligation with investors — The Condia\n• Nigeria, Togo seek investors for $50 million data park project — TechCabal\n• develoPPP Ventures opens call for SA startups, offering $110k in matching funding — Disrupt Africa\n• Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today — Crunchbase News\n• Anthropic shares fall below IPO price, a worrying sign for AI startups — TechCrunch\n• Most Unicorns Are Worth More Than Their Last Funding-Round Valuations, Crunchbase Estimates — Crunchbase News",
+  "digest": "• A VC’s Quest To Fix The Massive Blind Spot In The Middle Of African Tech’s Debt Boom — WeeTracker\n• Payaza Enters Kenya After Repaying Sh8.5 Billion to Nigerian Investors — TechMoran\n• Nigerian Fintech Payaza Acquires Ghanaian Commerce Startup Seesail Technologies — WeeTracker\n• Nigeria’s Payaza acquires Ghana’s Seesail to bring commerce tools, finance to Africa’s small businesses — Disrupt Africa\n• Nigeria, Togo seek investors for $50 million data park project — TechCabal\n• develoPPP Ventures opens call for SA startups, offering $110k in matching funding — Disrupt Africa\n• Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today — Crunchbase News\n• Anthropic shares fall below IPO price, a worrying sign for AI startups — TechCrunch\n• Most Unicorns Are Worth More Than Their Last Funding-Round Valuations, Crunchbase Estimates — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
@@ -75,10 +75,11 @@
     "WeeTracker",
     "TechMoran",
     "Launch Base Africa",
-    "The Condia",
     "Africa: The Big Deal",
     "TechCrunch",
     "Crunchbase News"
   ],
-  "sources_failed": []
+  "sources_failed": [
+    "The Condia"
+  ]
 }
