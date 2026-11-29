@@ -1,6 +1,6 @@
 {
   "date_label": "Sun 29 Nov",
-  "updated": "14:01 EAT, Sun 29 Nov 2026",
+  "updated": "15:40 EAT, Sun 29 Nov 2026",
   "count": 9,
   "items": [
     {
@@ -25,11 +25,11 @@
       "age": "Fri 14:32"
     },
     {
-      "title": "Nigeria’s Payaza acquires Ghana’s Seesail to bring commerce tools, finance to Africa’s small businesses",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/11/27/nigerias-payaza-acquires-ghanas-seesail-to-bring-commerce-tools-finance-to-africas-small-businesses/?utm_source=rss&utm_medium=rss&utm_campaign=nigerias-payaza-acquires-ghanas-seesail-to-bring-commerce-tools-finance-to-africas-small-businesses",
+      "title": "Payaza settles ₦88.94 billion commercial paper obligation with investors",
+      "source": "The Condia",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tejdqZEZVTmlDb0RBTEw2NkpSVkFOVGRDeWFXeXMwX3NHb1BpODlzSmJUU2hDSF84RmM3ZDdiMUNMY0E1TVJueVdJQlRfQ3ZvSDVpSERDeThhdkFUR0dlU29kNEZFclk?oc=5",
       "region": "africa",
-      "age": "Fri 12:00"
+      "age": "Fri 14:02"
     },
     {
       "title": "Nigeria, Togo seek investors for $50 million data park project",
@@ -46,6 +46,13 @@
       "age": "Fri 10:00"
     },
     {
+      "title": "The Art of The Terrible Startup Name",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/startups/bad-startup-name-examples-advice-grok/",
+      "region": "global",
+      "age": "Wed 15:00"
+    },
+    {
       "title": "Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today",
       "source": "Crunchbase News",
       "link": "https://news.crunchbase.com/ma/your-ai-startups-exit-is-being-shaped-by-the-deals-you-sign-today/",
@@ -58,16 +65,9 @@
       "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
       "region": "global",
       "age": "Tue 21:30"
-    },
-    {
-      "title": "Most Unicorns Are Worth More Than Their Last Funding-Round Valuations, Crunchbase Estimates",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/venture/unicorn-startup-current-valuations-thinking-machines-sierra-crunchbase/",
-      "region": "global",
-      "age": "Mon 15:00"
     }
   ],
-  "digest": "• A VC’s Quest To Fix The Massive Blind Spot In The Middle Of African Tech’s Debt Boom — WeeTracker\n• Payaza Enters Kenya After Repaying Sh8.5 Billion to Nigerian Investors — TechMoran\n• Nigerian Fintech Payaza Acquires Ghanaian Commerce Startup Seesail Technologies — WeeTracker\n• Nigeria’s Payaza acquires Ghana’s Seesail to bring commerce tools, finance to Africa’s small businesses — Disrupt Africa\n• Nigeria, Togo seek investors for $50 million data park project — TechCabal\n• develoPPP Ventures opens call for SA startups, offering $110k in matching funding — Disrupt Africa\n• Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today — Crunchbase News\n• Anthropic shares fall below IPO price, a worrying sign for AI startups — TechCrunch\n• Most Unicorns Are Worth More Than Their Last Funding-Round Valuations, Crunchbase Estimates — Crunchbase News",
+  "digest": "• A VC’s Quest To Fix The Massive Blind Spot In The Middle Of African Tech’s Debt Boom — WeeTracker\n• Payaza Enters Kenya After Repaying Sh8.5 Billion to Nigerian Investors — TechMoran\n• Nigerian Fintech Payaza Acquires Ghanaian Commerce Startup Seesail Technologies — WeeTracker\n• Payaza settles ₦88.94 billion commercial paper obligation with investors — The Condia\n• Nigeria, Togo seek investors for $50 million data park project — TechCabal\n• develoPPP Ventures opens call for SA startups, offering $110k in matching funding — Disrupt Africa\n• The Art of The Terrible Startup Name — Crunchbase News\n• Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today — Crunchbase News\n• Anthropic shares fall below IPO price, a worrying sign for AI startups — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
@@ -75,11 +75,10 @@
     "WeeTracker",
     "TechMoran",
     "Launch Base Africa",
+    "The Condia",
     "Africa: The Big Deal",
     "TechCrunch",
     "Crunchbase News"
   ],
-  "sources_failed": [
-    "The Condia"
-  ]
+  "sources_failed": []
 }
