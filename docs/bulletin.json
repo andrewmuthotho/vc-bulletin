@@ -1,8 +1,15 @@
 {
   "date_label": "Mon 30 Nov",
-  "updated": "17:32 EAT, Mon 30 Nov 2026",
+  "updated": "19:15 EAT, Mon 30 Nov 2026",
   "count": 9,
   "items": [
+    {
+      "title": "How HBC’s FourthMainland Fund decides which African creative businesses deserve capital",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/11/30/fourthmainland-fund-ask-an-investor/",
+      "region": "africa",
+      "age": "Mon 17:57"
+    },
     {
       "title": "WIOCC Secures US DFC Investment as African Capital Alliance Exits",
       "source": "TechMoran",
@@ -32,16 +39,9 @@
       "age": "Mon 09:00"
     },
     {
-      "title": "UK Puts Another $58M into Climate Tech’s ‘Valley of Death’ in Africa",
-      "source": "Launch Base Africa",
-      "link": "https://launchbaseafrica.com/2026/11/30/a2d-facility/?utm_source=rss&utm_medium=rss&utm_campaign=a2d-facility",
-      "region": "africa",
-      "age": "Mon 08:30"
-    },
-    {
       "title": "Red Sea Rerouting: Maersk-Backed Freight Startup Trella Raises $22M as Cargo Shifts to Roads",
       "source": "Launch Base Africa",
-      "link": "https://launchbaseafrica.com/2026/11/30/freight-startup-trella/?utm_source=rss&utm_medium=rss&utm_campaign=freight-startup-trella",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByUXgyQXlaZHJIam05dXBTVzV6UXMwS3p3QnctOWV5LXdQcU5sdGV5XzFZenF6UGpCQ2VMUUtyNHozQjFNd2hpRVlVcUFTbDY1RzJxYjY3NmdhdmJ3aE9zek05alFzSWM3aTg0bm8wMTE?oc=5",
       "region": "africa",
       "age": "Mon 08:10"
     },
@@ -67,7 +67,7 @@
       "age": "Tue 21:30"
     }
   ],
-  "digest": "• WIOCC Secures US DFC Investment as African Capital Alliance Exits — TechMoran\n• Egyptian climate-tech startup NoorNation raises $1.05m seed round — Disrupt Africa\n• AFRIDATA secures Lagos Free Zone partnership for proposed $1bn data centre project — TechCabal\n• Egyptian logistics startup Trella raises $22m pre-Series C funding round — Disrupt Africa\n• UK Puts Another $58M into Climate Tech’s ‘Valley of Death’ in Africa — Launch Base Africa\n• Red Sea Rerouting: Maersk-Backed Freight Startup Trella Raises $22M as Cargo Shifts to Roads — Launch Base Africa\n• A Venture Investor On What It Takes For AI To Earn More Enterprise Spending — Crunchbase News\n• Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today — Crunchbase News\n• Anthropic shares fall below IPO price, a worrying sign for AI startups — TechCrunch",
+  "digest": "• How HBC’s FourthMainland Fund decides which African creative businesses deserve capital — TechCabal\n• WIOCC Secures US DFC Investment as African Capital Alliance Exits — TechMoran\n• Egyptian climate-tech startup NoorNation raises $1.05m seed round — Disrupt Africa\n• AFRIDATA secures Lagos Free Zone partnership for proposed $1bn data centre project — TechCabal\n• Egyptian logistics startup Trella raises $22m pre-Series C funding round — Disrupt Africa\n• Red Sea Rerouting: Maersk-Backed Freight Startup Trella Raises $22M as Cargo Shifts to Roads — Launch Base Africa\n• A Venture Investor On What It Takes For AI To Earn More Enterprise Spending — Crunchbase News\n• Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today — Crunchbase News\n• Anthropic shares fall below IPO price, a worrying sign for AI startups — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
