@@ -1,6 +1,6 @@
 {
   "date_label": "Thu 03 Dec",
-  "updated": "04:06 EAT, Thu 03 Dec 2026",
+  "updated": "06:11 EAT, Thu 03 Dec 2026",
   "count": 9,
   "items": [
     {
@@ -53,21 +53,21 @@
       "age": "Wed 15:00"
     },
     {
+      "title": "If Your Startup Can’t Survive Your Week Off, You Built A Job, Not A Company",
+      "source": "Crunchbase News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDZGYkd5aFhpYTVKRXN0NE1lRThDWjJ3eHRuaVZMMHBRY0VxbXNZczRGM1RxeEV6UkhGSmFBY1otbnNCc0NhX3BiZXNNVnRRM09NN1dTMUc2dlZZTFA3VF9Ea0c2S1pNQ1V1dWlwSEZWUXJIM05rcGlwN2dKMmhjdDhyRldxQzNGMkJVV2M0SlNTdFlMNTVFNnp1RjJuYmJ1cGJRaGxtcw?oc=5",
+      "region": "global",
+      "age": "Wed 15:00"
+    },
+    {
       "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
       "region": "global",
       "age": "Wed 10:00"
-    },
-    {
-      "title": "Khosla Ventures files to raise more than $6B across three new funds",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-      "region": "global",
-      "age": "Tue 17:20"
     }
   ],
-  "digest": "• Africa Eats writes down $7.7 million TRUK stake after fleet discrepancy — TechCabal\n• Nigerian on-demand delivery startup Chowdeck raises $21m Series B round — Disrupt Africa\n• Egypt’s Trella Raises USD 22 M Pre-Series C To Expand Logistics Network — WeeTracker\n• Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m — Disrupt Africa\n• Chowdeck Raises $21 Million to Expand Delivery and Quick Commerce Across Africa — TechMoran\n• Nigerian Food Delivery Startup Chowdeck Raises USD 21 M Series B To Expand Across Africa — WeeTracker\n• Biotech Megarounds Are On The Rise, Boosted By AI — Crunchbase News\n• Europe’s Planet A looks beyond climate tech with new $215M fund — TechCrunch\n• Khosla Ventures files to raise more than $6B across three new funds — TechCrunch",
+  "digest": "• Africa Eats writes down $7.7 million TRUK stake after fleet discrepancy — TechCabal\n• Nigerian on-demand delivery startup Chowdeck raises $21m Series B round — Disrupt Africa\n• Egypt’s Trella Raises USD 22 M Pre-Series C To Expand Logistics Network — WeeTracker\n• Pan-African VC form LoftyInc Capital closes Alpha Fund at over $60m — Disrupt Africa\n• Chowdeck Raises $21 Million to Expand Delivery and Quick Commerce Across Africa — TechMoran\n• Nigerian Food Delivery Startup Chowdeck Raises USD 21 M Series B To Expand Across Africa — WeeTracker\n• Biotech Megarounds Are On The Rise, Boosted By AI — Crunchbase News\n• If Your Startup Can’t Survive Your Week Off, You Built A Job, Not A Company — Crunchbase News\n• Europe’s Planet A looks beyond climate tech with new $215M fund — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
