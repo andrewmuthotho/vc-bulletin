@@ -1,15 +1,8 @@
 {
   "date_label": "Fri 04 Dec",
-  "updated": "06:36 EAT, Fri 04 Dec 2026",
+  "updated": "07:50 EAT, Fri 04 Dec 2026",
   "count": 9,
   "items": [
-    {
-      "title": "Inside FourthMainland Fund, Chude Jideonwo's bet on Africa's creator economy",
-      "source": "Techpoint Africa",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ERmNrcEhYYjBsZXBibTJpQzNLTzV2OUlBVlg3TTZtOXpZODdmbm4zN2hmRmhOUHRJZVZ3N1NpY082MHF5Q1pHcnl4YVpKaFdzT3JXUTROdU5iUmJkOWI0QWNBdktya1JWOE02ejhaTUI?oc=5",
-      "region": "africa",
-      "age": "Fri 06:00"
-    },
     {
       "title": "LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies",
       "source": "TechMoran",
@@ -46,6 +39,13 @@
       "age": "Thu 10:00"
     },
     {
+      "title": "Billionaire Johann Rupert’s Remgro Backs Payments Startup Stitch in Rare Domestic Fintech Bet",
+      "source": "Launch Base Africa",
+      "link": "https://launchbaseafrica.com/2026/12/03/payments-startup-stitch-billionaire-johann-rupert/?utm_source=rss&utm_medium=rss&utm_campaign=payments-startup-stitch-billionaire-johann-rupert",
+      "region": "africa",
+      "age": "Thu 08:25"
+    },
+    {
       "title": "T. Rowe Price raises $880M for late-stage startups",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
@@ -67,7 +67,7 @@
       "age": "Thu 15:00"
     }
   ],
-  "digest": "• Inside FourthMainland Fund, Chude Jideonwo's bet on Africa's creator economy — Techpoint Africa\n• LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies — TechMoran\n• Vodafone Secures $472 Million From EU to Expand African Telecom Networks — TechMoran\n• SA’s Valternative Energy Raises USD 42.3 M To Expand Electric Vehicle Fleet — WeeTracker\n• Why returning capital to LPs should be norm, not exception — Disrupt Africa\n• African startups invited to apply for $53k Basel Goes Circular! Award — Disrupt Africa\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S. — Crunchbase News\n• 11 Companies Raised More Than Half Of November’s $50B In Startup Funding — Crunchbase News",
+  "digest": "• LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies — TechMoran\n• Vodafone Secures $472 Million From EU to Expand African Telecom Networks — TechMoran\n• SA’s Valternative Energy Raises USD 42.3 M To Expand Electric Vehicle Fleet — WeeTracker\n• Why returning capital to LPs should be norm, not exception — Disrupt Africa\n• African startups invited to apply for $53k Basel Goes Circular! Award — Disrupt Africa\n• Billionaire Johann Rupert’s Remgro Backs Payments Startup Stitch in Rare Domestic Fintech Bet — Launch Base Africa\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S. — Crunchbase News\n• 11 Companies Raised More Than Half Of November’s $50B In Startup Funding — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
