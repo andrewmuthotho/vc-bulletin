@@ -1,6 +1,6 @@
 {
   "date_label": "Sat 05 Dec",
-  "updated": "14:13 EAT, Sat 05 Dec 2026",
+  "updated": "15:39 EAT, Sat 05 Dec 2026",
   "count": 9,
   "items": [
     {
@@ -46,6 +46,13 @@
       "age": "Fri 09:00"
     },
     {
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "region": "global",
+      "age": "Fri 23:51"
+    },
+    {
       "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
       "source": "Crunchbase News",
       "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
@@ -58,16 +65,9 @@
       "link": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
       "region": "global",
       "age": "Fri 15:00"
-    },
-    {
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "region": "global",
-      "age": "Fri 03:38"
     }
   ],
-  "digest": "• Moniepoint, PawaPay to Join Nairobi Tech Summit as Africa’s Digital Economy Expands — TechMoran\n• Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M — WeeTracker\n• Asali Africa to Launch EduGames on December 11, Offering Up to ₦10 Million in School Fee Grants — Techpoint Africa\n• Kenya’s Kenafric urges banks to put debt alongside new venture arm — Disrupt Africa\n• Valternative raises $42m to deploy 6,000 electric vehicles in South Africa — Techpoint Africa\n• LPs demand clearer exit paths as African fund managers raise capital — Disrupt Africa\n• The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — Crunchbase News\n• Biotech Startup Funding Hits Highest Level In Four Years — Crunchbase News\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch",
+  "digest": "• Moniepoint, PawaPay to Join Nairobi Tech Summit as Africa’s Digital Economy Expands — TechMoran\n• Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M — WeeTracker\n• Asali Africa to Launch EduGames on December 11, Offering Up to ₦10 Million in School Fee Grants — Techpoint Africa\n• Kenya’s Kenafric urges banks to put debt alongside new venture arm — Disrupt Africa\n• Valternative raises $42m to deploy 6,000 electric vehicles in South Africa — Techpoint Africa\n• LPs demand clearer exit paths as African fund managers raise capital — Disrupt Africa\n• India gives global startup investors a clearer tax playbook after Tiger Global setback — TechCrunch\n• The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — Crunchbase News\n• Biotech Startup Funding Hits Highest Level In Four Years — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
