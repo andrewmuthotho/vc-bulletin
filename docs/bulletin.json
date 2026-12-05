@@ -1,49 +1,63 @@
 {
-  "date_label": "Fri 04 Dec",
-  "updated": "08:36 EAT, Fri 04 Dec 2026",
+  "date_label": "Sat 05 Dec",
+  "updated": "14:13 EAT, Sat 05 Dec 2026",
   "count": 9,
   "items": [
     {
-      "title": "LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies",
+      "title": "Moniepoint, PawaPay to Join Nairobi Tech Summit as Africa’s Digital Economy Expands",
       "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/03/loftyinc-closes-fund-above-60-million-to-back-africas-next-growth-companies/",
+      "link": "https://techmoran.com/2026/12/04/moniepoint-pawapay-to-join-nairobi-tech-summit-as-africas-digital-economy-expands/",
       "region": "africa",
-      "age": "Thu 15:42"
+      "age": "Fri 20:20"
     },
     {
-      "title": "Vodafone Secures $472 Million From EU to Expand African Telecom Networks",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/03/vodafone-secures-472-million-from-eu-to-expand-african-telecom-networks/",
-      "region": "africa",
-      "age": "Thu 14:53"
-    },
-    {
-      "title": "SA’s Valternative Energy Raises USD 42.3 M To Expand Electric Vehicle Fleet",
+      "title": "Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M",
       "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/03/valternative-energy-raises-usd42m-electric-vehicle-fleet/",
+      "link": "https://weetracker.com/2026/12/04/talenteo-raises-seed-funding-over-1-million/",
       "region": "africa",
-      "age": "Thu 14:23"
+      "age": "Fri 18:17"
     },
     {
-      "title": "Why returning capital to LPs should be norm, not exception",
+      "title": "Asali Africa to Launch EduGames on December 11, Offering Up to ₦10 Million in School Fee Grants",
+      "source": "Techpoint Africa",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56dW9NVlFDTk9TeFlhbW1INHRFTVJtbk5yQmQ0SF9UbTVVRUxGdkNDWFNjYnNUVkpjR04zVGVDY0htbThzVWVuSlU3cDA0MnVEX0E2WktNcmVJdFhjZzlnX25VS2ZtMW8?oc=5",
+      "region": "africa",
+      "age": "Fri 16:28"
+    },
+    {
+      "title": "Kenya’s Kenafric urges banks to put debt alongside new venture arm",
       "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/03/why-returning-capital-to-lps-should-be-norm-not-exception/?utm_source=rss&utm_medium=rss&utm_campaign=why-returning-capital-to-lps-should-be-norm-not-exception",
+      "link": "https://disruptafrica.com/2026/12/04/kenyas-kenafric-urges-banks-to-put-debt-alongside-new-venture-arm/?utm_source=rss&utm_medium=rss&utm_campaign=kenyas-kenafric-urges-banks-to-put-debt-alongside-new-venture-arm",
       "region": "africa",
-      "age": "Thu 12:00"
+      "age": "Fri 12:00"
     },
     {
-      "title": "African startups invited to apply for $53k Basel Goes Circular! Award",
+      "title": "Valternative raises $42m to deploy 6,000 electric vehicles in South Africa",
+      "source": "Techpoint Africa",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BbmRwZ1NGS1RKb04tTG4zbU9fYncxbUlsT202cmV6N3lXdGRSX29VVWM1LUh2cDRUZUxXLWVXemF2UGFrZTNGNk5qMHhIT3pJUTNvSDhLU21Uci1Ed3RwZkhqM0gwQQ?oc=5",
+      "region": "africa",
+      "age": "Fri 10:00"
+    },
+    {
+      "title": "LPs demand clearer exit paths as African fund managers raise capital",
       "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/03/african-startups-invited-to-apply-for-53k-basel-goes-circular-award/?utm_source=rss&utm_medium=rss&utm_campaign=african-startups-invited-to-apply-for-53k-basel-goes-circular-award",
+      "link": "https://disruptafrica.com/2026/12/04/lps-demand-clearer-exit-paths-as-african-fund-managers-raise-capital/?utm_source=rss&utm_medium=rss&utm_campaign=lps-demand-clearer-exit-paths-as-african-fund-managers-raise-capital",
       "region": "africa",
-      "age": "Thu 10:00"
+      "age": "Fri 09:00"
     },
     {
-      "title": "Billionaire Johann Rupert’s Remgro Backs Payments Startup Stitch in Rare Domestic Fintech Bet",
-      "source": "Launch Base Africa",
-      "link": "https://launchbaseafrica.com/2026/12/03/payments-startup-stitch-billionaire-johann-rupert/?utm_source=rss&utm_medium=rss&utm_campaign=payments-startup-stitch-billionaire-johann-rupert",
-      "region": "africa",
-      "age": "Thu 08:25"
+      "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+      "region": "global",
+      "age": "Fri 21:40"
+    },
+    {
+      "title": "Biotech Startup Funding Hits Highest Level In Four Years",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+      "region": "global",
+      "age": "Fri 15:00"
     },
     {
       "title": "T. Rowe Price raises $880M for late-stage startups",
@@ -51,23 +65,9 @@
       "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
       "region": "global",
       "age": "Fri 03:38"
-    },
-    {
-      "title": "Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.",
-      "source": "Crunchbase News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORExYVTZ4ZUxIbVprYmV1NE9YNVdvaGRJLUNJNy15VHpXXzlMdkpfTGZIV2FTUVotclEtNkg5WWlXQ1NycnlCWjhUa3h5a2ZHbkRIdEtBWFpwVklXRGZRamFFSUg2ZmxPWENRSjEtWU54Y2lUTUQtR2hPc05QcmUyelVBNmNOMjFmdTJNdG9qNlZfemRQUUd1OGZqTEFWdDZqbTltOQ?oc=5",
-      "region": "global",
-      "age": "Thu 17:30"
-    },
-    {
-      "title": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
-      "source": "Crunchbase News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTEtnU0Jidmd0N3lYOVJQUWdYS1NrdWZOT01yOEN2Yjk3QnF5QVdsdUEtNlRZdDVKWVJIcjYtb2IwbTFUVWNMZE00cm02T3dNaUVLbGhhX0ZSUDlOMUdzTG0wem95a1NpbFNQdURFbjFLb01rWG5sV21FMEJ1ZGhZYjRnUEZWcldxTkRFLVBhM1J6ZGk1TUduaktQVQ?oc=5",
-      "region": "global",
-      "age": "Thu 15:00"
     }
   ],
-  "digest": "• LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies — TechMoran\n• Vodafone Secures $472 Million From EU to Expand African Telecom Networks — TechMoran\n• SA’s Valternative Energy Raises USD 42.3 M To Expand Electric Vehicle Fleet — WeeTracker\n• Why returning capital to LPs should be norm, not exception — Disrupt Africa\n• African startups invited to apply for $53k Basel Goes Circular! Award — Disrupt Africa\n• Billionaire Johann Rupert’s Remgro Backs Payments Startup Stitch in Rare Domestic Fintech Bet — Launch Base Africa\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S. — Crunchbase News\n• 11 Companies Raised More Than Half Of November’s $50B In Startup Funding — Crunchbase News",
+  "digest": "• Moniepoint, PawaPay to Join Nairobi Tech Summit as Africa’s Digital Economy Expands — TechMoran\n• Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M — WeeTracker\n• Asali Africa to Launch EduGames on December 11, Offering Up to ₦10 Million in School Fee Grants — Techpoint Africa\n• Kenya’s Kenafric urges banks to put debt alongside new venture arm — Disrupt Africa\n• Valternative raises $42m to deploy 6,000 electric vehicles in South Africa — Techpoint Africa\n• LPs demand clearer exit paths as African fund managers raise capital — Disrupt Africa\n• The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — Crunchbase News\n• Biotech Startup Funding Hits Highest Level In Four Years — Crunchbase News\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
