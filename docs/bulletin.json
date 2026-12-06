@@ -1,28 +1,14 @@
 {
-  "date_label": "Sat 05 Dec",
-  "updated": "16:50 EAT, Sat 05 Dec 2026",
+  "date_label": "Sun 06 Dec",
+  "updated": "13:55 EAT, Sun 06 Dec 2026",
   "count": 9,
   "items": [
-    {
-      "title": "Moniepoint, PawaPay to Join Nairobi Tech Summit as Africa’s Digital Economy Expands",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/04/moniepoint-pawapay-to-join-nairobi-tech-summit-as-africas-digital-economy-expands/",
-      "region": "africa",
-      "age": "Fri 20:20"
-    },
     {
       "title": "Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M",
       "source": "WeeTracker",
       "link": "https://weetracker.com/2026/12/04/talenteo-raises-seed-funding-over-1-million/",
       "region": "africa",
       "age": "Fri 18:17"
-    },
-    {
-      "title": "Asali Africa to Launch EduGames on December 11, Offering Up to ₦10 Million in School Fee Grants",
-      "source": "Techpoint Africa",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56dW9NVlFDTk9TeFlhbW1INHRFTVJtbk5yQmQ0SF9UbTVVRUxGdkNDWFNjYnNUVkpjR04zVGVDY0htbThzVWVuSlU3cDA0MnVEX0E2WktNcmVJdFhjZzlnX25VS2ZtMW8?oc=5",
-      "region": "africa",
-      "age": "Fri 16:28"
     },
     {
       "title": "Kenya’s Kenafric urges banks to put debt alongside new venture arm",
@@ -46,11 +32,18 @@
       "age": "Fri 09:00"
     },
     {
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "region": "global",
-      "age": "Fri 23:51"
+      "title": "LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/03/loftyinc-closes-fund-above-60-million-to-back-africas-next-growth-companies/",
+      "region": "africa",
+      "age": "Thu 15:42"
+    },
+    {
+      "title": "SA’s Valternative Energy Raises USD 42.3 M To Expand Electric Vehicle Fleet",
+      "source": "WeeTracker",
+      "link": "https://weetracker.com/2026/12/03/valternative-energy-raises-usd42m-electric-vehicle-fleet/",
+      "region": "africa",
+      "age": "Thu 14:23"
     },
     {
       "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
@@ -60,14 +53,21 @@
       "age": "Fri 21:40"
     },
     {
-      "title": "Biotech Startup Funding Hits Highest Level In Four Years",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
       "region": "global",
-      "age": "Fri 15:00"
+      "age": "Fri 03:38"
+    },
+    {
+      "title": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+      "region": "global",
+      "age": "Thu 15:00"
     }
   ],
-  "digest": "• Moniepoint, PawaPay to Join Nairobi Tech Summit as Africa’s Digital Economy Expands — TechMoran\n• Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M — WeeTracker\n• Asali Africa to Launch EduGames on December 11, Offering Up to ₦10 Million in School Fee Grants — Techpoint Africa\n• Kenya’s Kenafric urges banks to put debt alongside new venture arm — Disrupt Africa\n• Valternative raises $42m to deploy 6,000 electric vehicles in South Africa — Techpoint Africa\n• LPs demand clearer exit paths as African fund managers raise capital — Disrupt Africa\n• India gives global startup investors a clearer tax playbook after Tiger Global setback — TechCrunch\n• The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — Crunchbase News\n• Biotech Startup Funding Hits Highest Level In Four Years — Crunchbase News",
+  "digest": "• Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M — WeeTracker\n• Kenya’s Kenafric urges banks to put debt alongside new venture arm — Disrupt Africa\n• Valternative raises $42m to deploy 6,000 electric vehicles in South Africa — Techpoint Africa\n• LPs demand clearer exit paths as African fund managers raise capital — Disrupt Africa\n• LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies — TechMoran\n• SA’s Valternative Energy Raises USD 42.3 M To Expand Electric Vehicle Fleet — WeeTracker\n• The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — Crunchbase News\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• 11 Companies Raised More Than Half Of November’s $50B In Startup Funding — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
