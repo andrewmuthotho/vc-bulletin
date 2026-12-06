@@ -1,6 +1,6 @@
 {
   "date_label": "Sun 06 Dec",
-  "updated": "15:40 EAT, Sun 06 Dec 2026",
+  "updated": "16:59 EAT, Sun 06 Dec 2026",
   "count": 9,
   "items": [
     {
@@ -16,6 +16,13 @@
       "link": "https://weetracker.com/2026/12/04/talenteo-raises-seed-funding-over-1-million/",
       "region": "africa",
       "age": "Fri 18:17"
+    },
+    {
+      "title": "Asali Africa to Launch EduGames on December 11, Offering Up to ₦10 Million in School Fee Grants",
+      "source": "Techpoint Africa",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56dW9NVlFDTk9TeFlhbW1INHRFTVJtbk5yQmQ0SF9UbTVVRUxGdkNDWFNjYnNUVkpjR04zVGVDY0htbThzVWVuSlU3cDA0MnVEX0E2WktNcmVJdFhjZzlnX25VS2ZtMW8?oc=5",
+      "region": "africa",
+      "age": "Fri 16:28"
     },
     {
       "title": "Kenya’s Kenafric urges banks to put debt alongside new venture arm",
@@ -39,13 +46,6 @@
       "age": "Fri 09:00"
     },
     {
-      "title": "LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/03/loftyinc-closes-fund-above-60-million-to-back-africas-next-growth-companies/",
-      "region": "africa",
-      "age": "Thu 15:42"
-    },
-    {
       "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
       "source": "Crunchbase News",
       "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
@@ -67,7 +67,7 @@
       "age": "Thu 17:30"
     }
   ],
-  "digest": "• Kenya Power Targets Tourism Sector as EV Charging Revenue Hits Sh185 Million — TechMoran\n• Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M — WeeTracker\n• Kenya’s Kenafric urges banks to put debt alongside new venture arm — Disrupt Africa\n• Valternative raises $42m to deploy 6,000 electric vehicles in South Africa — Techpoint Africa\n• LPs demand clearer exit paths as African fund managers raise capital — Disrupt Africa\n• LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies — TechMoran\n• The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — Crunchbase News\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S. — Crunchbase News",
+  "digest": "• Kenya Power Targets Tourism Sector as EV Charging Revenue Hits Sh185 Million — TechMoran\n• Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M — WeeTracker\n• Asali Africa to Launch EduGames on December 11, Offering Up to ₦10 Million in School Fee Grants — Techpoint Africa\n• Kenya’s Kenafric urges banks to put debt alongside new venture arm — Disrupt Africa\n• Valternative raises $42m to deploy 6,000 electric vehicles in South Africa — Techpoint Africa\n• LPs demand clearer exit paths as African fund managers raise capital — Disrupt Africa\n• The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — Crunchbase News\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S. — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
