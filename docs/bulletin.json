@@ -1,8 +1,15 @@
 {
   "date_label": "Sun 06 Dec",
-  "updated": "13:55 EAT, Sun 06 Dec 2026",
+  "updated": "15:40 EAT, Sun 06 Dec 2026",
   "count": 9,
   "items": [
+    {
+      "title": "Kenya Power Targets Tourism Sector as EV Charging Revenue Hits Sh185 Million",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/05/kenya-power-targets-tourism-sector-as-ev-charging-revenue-hits-sh185-million/",
+      "region": "africa",
+      "age": "Sat 18:25"
+    },
     {
       "title": "Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M",
       "source": "WeeTracker",
@@ -39,13 +46,6 @@
       "age": "Thu 15:42"
     },
     {
-      "title": "SA’s Valternative Energy Raises USD 42.3 M To Expand Electric Vehicle Fleet",
-      "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/03/valternative-energy-raises-usd42m-electric-vehicle-fleet/",
-      "region": "africa",
-      "age": "Thu 14:23"
-    },
-    {
       "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
       "source": "Crunchbase News",
       "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
@@ -60,14 +60,14 @@
       "age": "Fri 03:38"
     },
     {
-      "title": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+      "title": "Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.",
       "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+      "link": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
       "region": "global",
-      "age": "Thu 15:00"
+      "age": "Thu 17:30"
     }
   ],
-  "digest": "• Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M — WeeTracker\n• Kenya’s Kenafric urges banks to put debt alongside new venture arm — Disrupt Africa\n• Valternative raises $42m to deploy 6,000 electric vehicles in South Africa — Techpoint Africa\n• LPs demand clearer exit paths as African fund managers raise capital — Disrupt Africa\n• LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies — TechMoran\n• SA’s Valternative Energy Raises USD 42.3 M To Expand Electric Vehicle Fleet — WeeTracker\n• The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — Crunchbase News\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• 11 Companies Raised More Than Half Of November’s $50B In Startup Funding — Crunchbase News",
+  "digest": "• Kenya Power Targets Tourism Sector as EV Charging Revenue Hits Sh185 Million — TechMoran\n• Algerian HR-Tech Startup Talenteo Raises Seed Funding To Take Total Capital Above USD 1 M — WeeTracker\n• Kenya’s Kenafric urges banks to put debt alongside new venture arm — Disrupt Africa\n• Valternative raises $42m to deploy 6,000 electric vehicles in South Africa — Techpoint Africa\n• LPs demand clearer exit paths as African fund managers raise capital — Disrupt Africa\n• LoftyInc Closes Fund Above $60 Million to Back Africa’s Next Growth Companies — TechMoran\n• The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — Crunchbase News\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S. — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
