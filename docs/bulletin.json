@@ -1,35 +1,28 @@
 {
   "date_label": "Mon 07 Dec",
-  "updated": "15:10 EAT, Mon 07 Dec 2026",
+  "updated": "17:16 EAT, Mon 07 Dec 2026",
   "count": 9,
   "items": [
+    {
+      "title": "Where to invest $740 today",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/12/07/investors-on-where-to-invest-740-dollars/",
+      "region": "africa",
+      "age": "Mon 17:15"
+    },
+    {
+      "title": "Kanessa Muluneh on the investment opportunities hiding in Africa’s ‘boring’ industries",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/12/07/nyle-ask-an-investor/",
+      "region": "africa",
+      "age": "Mon 15:15"
+    },
     {
       "title": "Chowdeck’s USD 21 M Expansion Push Bets On A Costly African Playbook Many Abandoned",
       "source": "WeeTracker",
       "link": "https://weetracker.com/2026/12/07/chowdecks-usd-21-m-expansion-push-bets-on-a-costly-african-playbook-many-abandoned/",
       "region": "africa",
       "age": "Mon 15:03"
-    },
-    {
-      "title": "Kenya’s first home-grown ETF gives investors a route into 12 banks",
-      "source": "TechCabal",
-      "link": "https://techcabal.com/2026/12/07/kenya-gets-its-own-etf/",
-      "region": "africa",
-      "age": "Mon 13:34"
-    },
-    {
-      "title": "Nigeria’s Shekel Mobility Secures USD 40 M To Expand Auto Dealer Financing In Africa",
-      "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/07/shekel-mobility-40-million-auto-dealer-financing/",
-      "region": "africa",
-      "age": "Mon 13:01"
-    },
-    {
-      "title": "Delta40 opens San Francisco office to connect African startups with US capital",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/07/delta40-opens-san-francisco-office-to-connect-african-startups-with-us-capital/?utm_source=rss&utm_medium=rss&utm_campaign=delta40-opens-san-francisco-office-to-connect-african-startups-with-us-capital",
-      "region": "africa",
-      "age": "Mon 12:00"
     },
     {
       "title": "Releasing 1% of African pension capital could unlock $10bn for GPs",
@@ -39,11 +32,18 @@
       "age": "Mon 09:00"
     },
     {
-      "title": "The Next Wave: Who still wants food delivery? Chowdeck’s investors",
-      "source": "TechCabal",
-      "link": "https://techcabal.com/2026/12/06/chowdeck-the-next-wave/",
+      "title": "“Badly Structured Debt Can Be a Killer”: Inside LoftyInc’s $60M+ Playbook for African Tech",
+      "source": "Launch Base Africa",
+      "link": "https://launchbaseafrica.com/2026/12/07/loftyinc-new-african-tech-fund/?utm_source=rss&utm_medium=rss&utm_campaign=loftyinc-new-african-tech-fund",
       "region": "africa",
-      "age": "Sun 17:17"
+      "age": "Mon 08:29"
+    },
+    {
+      "title": "Shekel Mobility Secures $40m to Test Asset-Backed Lending in High-Rate Nigeria and Kenya",
+      "source": "Launch Base Africa",
+      "link": "https://launchbaseafrica.com/2026/12/07/shekel-mobility-secures-40m-to-test-asset-backed-lending-in-high-rate-nigeria-and-kenya/?utm_source=rss&utm_medium=rss&utm_campaign=shekel-mobility-secures-40m-to-test-asset-backed-lending-in-high-rate-nigeria-and-kenya",
+      "region": "africa",
+      "age": "Mon 08:09"
     },
     {
       "title": "T. Rowe Price raises $880M for late-stage startups",
@@ -67,7 +67,7 @@
       "age": "Tue 17:20"
     }
   ],
-  "digest": "• Chowdeck’s USD 21 M Expansion Push Bets On A Costly African Playbook Many Abandoned — WeeTracker\n• Kenya’s first home-grown ETF gives investors a route into 12 banks — TechCabal\n• Nigeria’s Shekel Mobility Secures USD 40 M To Expand Auto Dealer Financing In Africa — WeeTracker\n• Delta40 opens San Francisco office to connect African startups with US capital — Disrupt Africa\n• Releasing 1% of African pension capital could unlock $10bn for GPs — Disrupt Africa\n• The Next Wave: Who still wants food delivery? Chowdeck’s investors — TechCabal\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• 11 Companies Raised More Than Half Of November’s $50B In Startup Funding — Crunchbase News\n• Khosla Ventures files to raise more than $6B across three new funds — TechCrunch",
+  "digest": "• Where to invest $740 today — TechCabal\n• Kanessa Muluneh on the investment opportunities hiding in Africa’s ‘boring’ industries — TechCabal\n• Chowdeck’s USD 21 M Expansion Push Bets On A Costly African Playbook Many Abandoned — WeeTracker\n• Releasing 1% of African pension capital could unlock $10bn for GPs — Disrupt Africa\n• “Badly Structured Debt Can Be a Killer”: Inside LoftyInc’s $60M+ Playbook for African Tech — Launch Base Africa\n• Shekel Mobility Secures $40m to Test Asset-Backed Lending in High-Rate Nigeria and Kenya — Launch Base Africa\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• 11 Companies Raised More Than Half Of November’s $50B In Startup Funding — Crunchbase News\n• Khosla Ventures files to raise more than $6B across three new funds — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
