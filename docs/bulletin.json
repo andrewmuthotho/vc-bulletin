@@ -1,6 +1,6 @@
 {
   "date_label": "Mon 07 Dec",
-  "updated": "17:16 EAT, Mon 07 Dec 2026",
+  "updated": "19:25 EAT, Mon 07 Dec 2026",
   "count": 9,
   "items": [
     {
@@ -46,6 +46,13 @@
       "age": "Mon 08:09"
     },
     {
+      "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+      "region": "global",
+      "age": "Fri 21:40"
+    },
+    {
       "title": "T. Rowe Price raises $880M for late-stage startups",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
@@ -58,16 +65,9 @@
       "link": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
       "region": "global",
       "age": "Thu 15:00"
-    },
-    {
-      "title": "Khosla Ventures files to raise more than $6B across three new funds",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-      "region": "global",
-      "age": "Tue 17:20"
     }
   ],
-  "digest": "• Where to invest $740 today — TechCabal\n• Kanessa Muluneh on the investment opportunities hiding in Africa’s ‘boring’ industries — TechCabal\n• Chowdeck’s USD 21 M Expansion Push Bets On A Costly African Playbook Many Abandoned — WeeTracker\n• Releasing 1% of African pension capital could unlock $10bn for GPs — Disrupt Africa\n• “Badly Structured Debt Can Be a Killer”: Inside LoftyInc’s $60M+ Playbook for African Tech — Launch Base Africa\n• Shekel Mobility Secures $40m to Test Asset-Backed Lending in High-Rate Nigeria and Kenya — Launch Base Africa\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• 11 Companies Raised More Than Half Of November’s $50B In Startup Funding — Crunchbase News\n• Khosla Ventures files to raise more than $6B across three new funds — TechCrunch",
+  "digest": "• Where to invest $740 today — TechCabal\n• Kanessa Muluneh on the investment opportunities hiding in Africa’s ‘boring’ industries — TechCabal\n• Chowdeck’s USD 21 M Expansion Push Bets On A Costly African Playbook Many Abandoned — WeeTracker\n• Releasing 1% of African pension capital could unlock $10bn for GPs — Disrupt Africa\n• “Badly Structured Debt Can Be a Killer”: Inside LoftyInc’s $60M+ Playbook for African Tech — Launch Base Africa\n• Shekel Mobility Secures $40m to Test Asset-Backed Lending in High-Rate Nigeria and Kenya — Launch Base Africa\n• The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup — Crunchbase News\n• T. Rowe Price raises $880M for late-stage startups — TechCrunch\n• 11 Companies Raised More Than Half Of November’s $50B In Startup Funding — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
