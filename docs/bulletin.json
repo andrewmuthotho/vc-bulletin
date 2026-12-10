@@ -1,8 +1,43 @@
 {
-  "date_label": "Wed 09 Dec",
-  "updated": "21:30 EAT, Wed 09 Dec 2026",
+  "date_label": "Thu 10 Dec",
+  "updated": "20:19 EAT, Thu 10 Dec 2026",
   "count": 8,
   "items": [
+    {
+      "title": "SA fintech startup Stitch secures Invenfin funding as it expands beyond payments",
+      "source": "Disrupt Africa",
+      "link": "https://disruptafrica.com/2026/12/10/sa-fintech-startup-stitch-secures-invenfin-funding-as-it-expands-beyond-payments/?utm_source=rss&utm_medium=rss&utm_campaign=sa-fintech-startup-stitch-secures-invenfin-funding-as-it-expands-beyond-payments",
+      "region": "africa",
+      "age": "Thu 12:00"
+    },
+    {
+      "title": "MTN gets South African approval for $2.2bn IHS buyout",
+      "source": "Techpoint Africa",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11NGN2Tk5CMTlxMlFRTGxRbGN2STlYdVZuQ0V4bVRTMnFZZXdPN1E3cVFsWDloSE5IdlR2VGIxaVZfdnMzVUtPMHFIQWMxbDZVTTJnWXg3bGp3c3Y3MUtET0JOamNWaWdDMEEtSm9pRnI?oc=5",
+      "region": "africa",
+      "age": "Thu 10:25"
+    },
+    {
+      "title": "African startups raise $3.28 billion in 11 months",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/",
+      "region": "africa",
+      "age": "Thu 10:22"
+    },
+    {
+      "title": "SA EV startup Valternative raises $44m growth round",
+      "source": "Disrupt Africa",
+      "link": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/?utm_source=rss&utm_medium=rss&utm_campaign=sa-ev-startup-valternative-raises-44m-growth-round",
+      "region": "africa",
+      "age": "Thu 09:00"
+    },
+    {
+      "title": "KCB Commits KSh 8 Billion to Kenya’s Matatu SACCOs in EV Push",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/09/kcb-commits-ksh-8-billion-to-kenyas-matatu-saccos-in-ev-push/",
+      "region": "africa",
+      "age": "Wed 22:30"
+    },
     {
       "title": "TLCOM Promotes Andreata Muforo to Co-Managing Partner",
       "source": "TechMoran",
@@ -11,53 +46,18 @@
       "age": "Wed 17:06"
     },
     {
-      "title": "Nigerian auto dealer financing startup Shekel Mobility secures $40m in financing facilities",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/09/nigerian-auto-dealer-financing-startup-shekel-mobility-secures-40m-in-financing-facilities/?utm_source=rss&utm_medium=rss&utm_campaign=nigerian-auto-dealer-financing-startup-shekel-mobility-secures-40m-in-financing-facilities",
-      "region": "africa",
-      "age": "Wed 12:00"
-    },
-    {
-      "title": "IFC Backs $14M JUMO Deal as African Fintech Securitisation Gains Ground",
-      "source": "Launch Base Africa",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOXhCaS1ONUhNZDZfNlhPY0NiMTF6dm1BNk5rUWg2UWFNMGhCVXpHZ1hMRWdRQV9ORHRQVDVKVFhqNUJtdWpPczBwcmRqcHhfcENPcElPdnR0aUVRN2hVSmkzckhsX2J3dmpWZ1I3LVBRa0VQMHktNjA3S2VnM1BUdjdtOE9KaGNvNGYzdldjQnpaejIxaUk4clhEc0t3RWI4b0wtUThxY1o0SUhrNDllSA?oc=5",
-      "region": "africa",
-      "age": "Wed 08:00"
-    },
-    {
-      "title": "AXIAN Investment joins Agrails’ $3.2 million seed round to expand embedded insurance in Africa",
-      "source": "The Condia",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UaXFGSExUX25vb3hycDg1dy1HNm43T3A0UTR0bFkwTlVxWVkwMWhRZXJMRkgxbkRldzd5Sld3ZFZDcjJHbTRMRkw4MG9JZktRZ2NCTXZWTTZmYldfZV9TUVZXNnZodlc3T2c?oc=5",
-      "region": "africa",
-      "age": "Tue 16:39"
-    },
-    {
-      "title": "Zuri Health buys back early investors’ stakes in rare healthtech exit",
-      "source": "TechCabal",
-      "link": "https://techcabal.com/2026/12/08/zuri-health-exit/",
-      "region": "africa",
-      "age": "Tue 14:21"
-    },
-    {
-      "title": "Why secondaries are key to unlocking African VC returns",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/08/why-secondaries-are-key-to-unlocking-african-vc-returns/?utm_source=rss&utm_medium=rss&utm_campaign=why-secondaries-are-key-to-unlocking-african-vc-returns",
-      "region": "africa",
-      "age": "Tue 12:00"
-    },
-    {
-      "title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
+      "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
       "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+      "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
       "region": "global",
-      "age": "Wed 15:00"
+      "age": "Thu 16:00"
     },
     {
-      "title": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
+      "title": "Quantum Startup Funding Hits All-Time High",
       "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+      "link": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
       "region": "global",
-      "age": "Tue 18:00"
+      "age": "Wed 22:33"
     },
     {
       "title": "",
@@ -67,7 +67,7 @@
       "age": ""
     }
   ],
-  "digest": "• TLCOM Promotes Andreata Muforo to Co-Managing Partner — TechMoran\n• Nigerian auto dealer financing startup Shekel Mobility secures $40m in financing facilities — Disrupt Africa\n• IFC Backs $14M JUMO Deal as African Fintech Securitisation Gains Ground — Launch Base Africa\n• AXIAN Investment joins Agrails’ $3.2 million seed round to expand embedded insurance in Africa — The Condia\n• Zuri Health buys back early investors’ stakes in rare healthtech exit — TechCabal\n• Why secondaries are key to unlocking African VC returns — Disrupt Africa\n• Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026 — Crunchbase News\n• Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work — Crunchbase News",
+  "digest": "• SA fintech startup Stitch secures Invenfin funding as it expands beyond payments — Disrupt Africa\n• MTN gets South African approval for $2.2bn IHS buyout — Techpoint Africa\n• African startups raise $3.28 billion in 11 months — TechCabal\n• SA EV startup Valternative raises $44m growth round — Disrupt Africa\n• KCB Commits KSh 8 Billion to Kenya’s Matatu SACCOs in EV Push — TechMoran\n• TLCOM Promotes Andreata Muforo to Co-Managing Partner — TechMoran\n• Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings — Crunchbase News\n• Quantum Startup Funding Hits All-Time High — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
