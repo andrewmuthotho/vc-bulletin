@@ -1,14 +1,35 @@
 {
-  "date_label": "Thu 10 Dec",
-  "updated": "23:19 EAT, Thu 10 Dec 2026",
-  "count": 8,
+  "date_label": "Fri 11 Dec",
+  "updated": "21:42 EAT, Fri 11 Dec 2026",
+  "count": 9,
   "items": [
     {
-      "title": "SA fintech startup Stitch secures Invenfin funding as it expands beyond payments",
+      "title": "Egyptian gaming startup Eldera raises pre-seed funding round",
       "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/10/sa-fintech-startup-stitch-secures-invenfin-funding-as-it-expands-beyond-payments/?utm_source=rss&utm_medium=rss&utm_campaign=sa-fintech-startup-stitch-secures-invenfin-funding-as-it-expands-beyond-payments",
+      "link": "https://disruptafrica.com/2026/12/11/egyptian-gaming-startup-eldera-raises-pre-seed-funding-round/?utm_source=rss&utm_medium=rss&utm_campaign=egyptian-gaming-startup-eldera-raises-pre-seed-funding-round",
       "region": "africa",
-      "age": "Thu 12:00"
+      "age": "Fri 12:00"
+    },
+    {
+      "title": "Why exits are portfolio optimisation, not unicorn hunting",
+      "source": "Disrupt Africa",
+      "link": "https://disruptafrica.com/2026/12/11/why-exits-are-portfolio-optimisation-not-unicorn-hunting/?utm_source=rss&utm_medium=rss&utm_campaign=why-exits-are-portfolio-optimisation-not-unicorn-hunting",
+      "region": "africa",
+      "age": "Fri 09:00"
+    },
+    {
+      "title": "Series B Startups",
+      "source": "The Condia",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5T29ZTy1kcFVxZTQ3STNqUENmNGg0MEp6N2R2LVJIcXRVdVJPQTg2cFRvMS1HSURvYU12MkxEMGhGQlhZWDhfNjhWZ1lHcHZjd0lvN29GZ244QQ?oc=5",
+      "region": "africa",
+      "age": "Fri 07:25"
+    },
+    {
+      "title": "Bamboo, African Investment / Fintech Startup",
+      "source": "The Condia",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oX1lsQzh2alIza2ZYREt1dGFORlJoMGx5WHdsdGF0Yi14bGJsY2pvUG9DaWxjdGZlcjVtWDVvQkkxVG5DM2NmQ1NUTmROQQ?oc=5",
+      "region": "africa",
+      "age": "Thu 11:02"
     },
     {
       "title": "MTN gets South African approval for $2.2bn IHS buyout",
@@ -25,25 +46,18 @@
       "age": "Thu 10:22"
     },
     {
-      "title": "SA EV startup Valternative raises $44m growth round",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/?utm_source=rss&utm_medium=rss&utm_campaign=sa-ev-startup-valternative-raises-44m-growth-round",
-      "region": "africa",
-      "age": "Thu 09:00"
+      "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
+      "region": "global",
+      "age": "Fri 15:00"
     },
     {
-      "title": "KCB Commits KSh 8 Billion to Kenya’s Matatu SACCOs in EV Push",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/09/kcb-commits-ksh-8-billion-to-kenyas-matatu-saccos-in-ev-push/",
-      "region": "africa",
-      "age": "Wed 22:30"
-    },
-    {
-      "title": "TLCOM Promotes Andreata Muforo to Co-Managing Partner",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/09/tlcom-promotes-andreata-muforo-to-co-managing-partner/",
-      "region": "africa",
-      "age": "Wed 17:06"
+      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+      "region": "global",
+      "age": "Fri 01:56"
     },
     {
       "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
@@ -51,23 +65,9 @@
       "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
       "region": "global",
       "age": "Thu 16:00"
-    },
-    {
-      "title": "Quantum Startup Funding Hits All-Time High",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
-      "region": "global",
-      "age": "Wed 22:33"
-    },
-    {
-      "title": "",
-      "source": "",
-      "link": "",
-      "region": "",
-      "age": ""
     }
   ],
-  "digest": "• SA fintech startup Stitch secures Invenfin funding as it expands beyond payments — Disrupt Africa\n• MTN gets South African approval for $2.2bn IHS buyout — Techpoint Africa\n• African startups raise $3.28 billion in 11 months — TechCabal\n• SA EV startup Valternative raises $44m growth round — Disrupt Africa\n• KCB Commits KSh 8 Billion to Kenya’s Matatu SACCOs in EV Push — TechMoran\n• TLCOM Promotes Andreata Muforo to Co-Managing Partner — TechMoran\n• Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings — Crunchbase News\n• Quantum Startup Funding Hits All-Time High — Crunchbase News",
+  "digest": "• Egyptian gaming startup Eldera raises pre-seed funding round — Disrupt Africa\n• Why exits are portfolio optimisation, not unicorn hunting — Disrupt Africa\n• Series B Startups — The Condia\n• Bamboo, African Investment / Fintech Startup — The Condia\n• MTN gets South African approval for $2.2bn IHS buyout — Techpoint Africa\n• African startups raise $3.28 billion in 11 months — TechCabal\n• Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — Crunchbase News\n• StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 — TechCrunch\n• Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
