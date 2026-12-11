@@ -1,6 +1,6 @@
 {
   "date_label": "Fri 11 Dec",
-  "updated": "21:42 EAT, Fri 11 Dec 2026",
+  "updated": "23:10 EAT, Fri 11 Dec 2026",
   "count": 9,
   "items": [
     {
@@ -11,20 +11,6 @@
       "age": "Fri 12:00"
     },
     {
-      "title": "Why exits are portfolio optimisation, not unicorn hunting",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/11/why-exits-are-portfolio-optimisation-not-unicorn-hunting/?utm_source=rss&utm_medium=rss&utm_campaign=why-exits-are-portfolio-optimisation-not-unicorn-hunting",
-      "region": "africa",
-      "age": "Fri 09:00"
-    },
-    {
-      "title": "Series B Startups",
-      "source": "The Condia",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5T29ZTy1kcFVxZTQ3STNqUENmNGg0MEp6N2R2LVJIcXRVdVJPQTg2cFRvMS1HSURvYU12MkxEMGhGQlhZWDhfNjhWZ1lHcHZjd0lvN29GZ244QQ?oc=5",
-      "region": "africa",
-      "age": "Fri 07:25"
-    },
-    {
       "title": "Bamboo, African Investment / Fintech Startup",
       "source": "The Condia",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oX1lsQzh2alIza2ZYREt1dGFORlJoMGx5WHdsdGF0Yi14bGJsY2pvUG9DaWxjdGZlcjVtWDVvQkkxVG5DM2NmQ1NUTmROQQ?oc=5",
@@ -32,18 +18,32 @@
       "age": "Thu 11:02"
     },
     {
-      "title": "MTN gets South African approval for $2.2bn IHS buyout",
-      "source": "Techpoint Africa",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11NGN2Tk5CMTlxMlFRTGxRbGN2STlYdVZuQ0V4bVRTMnFZZXdPN1E3cVFsWDloSE5IdlR2VGIxaVZfdnMzVUtPMHFIQWMxbDZVTTJnWXg3bGp3c3Y3MUtET0JOamNWaWdDMEEtSm9pRnI?oc=5",
-      "region": "africa",
-      "age": "Thu 10:25"
-    },
-    {
       "title": "African startups raise $3.28 billion in 11 months",
       "source": "TechCabal",
       "link": "https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/",
       "region": "africa",
       "age": "Thu 10:22"
+    },
+    {
+      "title": "SA EV startup Valternative raises $44m growth round",
+      "source": "Disrupt Africa",
+      "link": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/?utm_source=rss&utm_medium=rss&utm_campaign=sa-ev-startup-valternative-raises-44m-growth-round",
+      "region": "africa",
+      "age": "Thu 09:00"
+    },
+    {
+      "title": "TLCOM Promotes Andreata Muforo to Co-Managing Partner",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/09/tlcom-promotes-andreata-muforo-to-co-managing-partner/",
+      "region": "africa",
+      "age": "Wed 17:06"
+    },
+    {
+      "title": "Nigeria Launches Bridge, a $1.6 Billion Fibre Network Project",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/09/nigeria-launches-bridge-a-1-6-billion-fibre-project/",
+      "region": "africa",
+      "age": "Wed 02:26"
     },
     {
       "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
@@ -67,7 +67,7 @@
       "age": "Thu 16:00"
     }
   ],
-  "digest": "• Egyptian gaming startup Eldera raises pre-seed funding round — Disrupt Africa\n• Why exits are portfolio optimisation, not unicorn hunting — Disrupt Africa\n• Series B Startups — The Condia\n• Bamboo, African Investment / Fintech Startup — The Condia\n• MTN gets South African approval for $2.2bn IHS buyout — Techpoint Africa\n• African startups raise $3.28 billion in 11 months — TechCabal\n• Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — Crunchbase News\n• StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 — TechCrunch\n• Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings — Crunchbase News",
+  "digest": "• Egyptian gaming startup Eldera raises pre-seed funding round — Disrupt Africa\n• Bamboo, African Investment / Fintech Startup — The Condia\n• African startups raise $3.28 billion in 11 months — TechCabal\n• SA EV startup Valternative raises $44m growth round — Disrupt Africa\n• TLCOM Promotes Andreata Muforo to Co-Managing Partner — TechMoran\n• Nigeria Launches Bridge, a $1.6 Billion Fibre Network Project — TechMoran\n• Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — Crunchbase News\n• StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 — TechCrunch\n• Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
