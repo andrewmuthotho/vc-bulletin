@@ -1,14 +1,28 @@
 {
   "date_label": "Sun 13 Dec",
-  "updated": "21:30 EAT, Sun 13 Dec 2026",
-  "count": 9,
+  "updated": "22:33 EAT, Sun 13 Dec 2026",
+  "count": 8,
   "items": [
+    {
+      "title": "Africa’s Quiet Venture-Backed Startup Reckoning in 2026",
+      "source": "Launch Base Africa",
+      "link": "https://launchbaseafrica.com/2026/12/11/africas-quiet-venture-backed-startup-reckoning-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=africas-quiet-venture-backed-startup-reckoning-in-2026",
+      "region": "africa",
+      "age": "Fri 23:00"
+    },
     {
       "title": "Woli Arole Launches Ourmonee, A Fintech for Nigerian SMEs that Combines Savings, Asset Funding and Investment",
       "source": "Techpoint Africa",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2FyZG9HQ0E5dnlyYkZoVDM1NWk2eHlXMWl0eWMzODRpcW84OV9iRWktUUpGc0VGNzFXcjRmdGk3UE42QkFlTEVlUjFOYy1QbXBidkFVVGxSMlhjSlhsVHFfQTZhYnRJUGFhbTZoOWliQ2Y5MFJ3U3Y4RFBlcmM1cnRZZzFMQ1Fwb3U1dmlBSHJBRWxNS2pwUmhFaEs?oc=5",
       "region": "africa",
       "age": "Fri 17:55"
+    },
+    {
+      "title": "Starlink Upstaged By Rival As Amazon Closes In On Elusive Licence In South Africa",
+      "source": "WeeTracker",
+      "link": "https://weetracker.com/2026/12/11/amazon-globalstar-south-africa-licence-starlink/",
+      "region": "africa",
+      "age": "Fri 14:56"
     },
     {
       "title": "Egyptian gaming startup Eldera raises pre-seed funding round",
@@ -18,32 +32,11 @@
       "age": "Fri 12:00"
     },
     {
-      "title": "African startups raise $3.28 billion in 11 months",
-      "source": "TechCabal",
-      "link": "https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/",
-      "region": "africa",
-      "age": "Thu 10:22"
-    },
-    {
-      "title": "SA EV startup Valternative raises $44m growth round",
+      "title": "Why exits are portfolio optimisation, not unicorn hunting",
       "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/10/sa-ev-startup-valternative-raises-44m-growth-round/?utm_source=rss&utm_medium=rss&utm_campaign=sa-ev-startup-valternative-raises-44m-growth-round",
+      "link": "https://disruptafrica.com/2026/12/11/why-exits-are-portfolio-optimisation-not-unicorn-hunting/?utm_source=rss&utm_medium=rss&utm_campaign=why-exits-are-portfolio-optimisation-not-unicorn-hunting",
       "region": "africa",
-      "age": "Thu 09:00"
-    },
-    {
-      "title": "TLCOM Promotes Andreata Muforo to Co-Managing Partner",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/09/tlcom-promotes-andreata-muforo-to-co-managing-partner/",
-      "region": "africa",
-      "age": "Wed 17:06"
-    },
-    {
-      "title": "CA Accelerates Universal Service Fund-Funded Mobile Network Expansion in Garissa",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/08/ca-accelerates-universal-service-fund-funded-mobile-network-expansion-in-garissa/",
-      "region": "africa",
-      "age": "Tue 03:00"
+      "age": "Fri 09:00"
     },
     {
       "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
@@ -65,9 +58,16 @@
       "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
       "region": "global",
       "age": "Fri 01:56"
+    },
+    {
+      "title": "",
+      "source": "",
+      "link": "",
+      "region": "",
+      "age": ""
     }
   ],
-  "digest": "• Woli Arole Launches Ourmonee, A Fintech for Nigerian SMEs that Combines Savings, Asset Funding and Investment — Techpoint Africa\n• Egyptian gaming startup Eldera raises pre-seed funding round — Disrupt Africa\n• African startups raise $3.28 billion in 11 months — TechCabal\n• SA EV startup Valternative raises $44m growth round — Disrupt Africa\n• TLCOM Promotes Andreata Muforo to Co-Managing Partner — TechMoran\n• CA Accelerates Universal Service Fund-Funded Mobile Network Expansion in Garissa — TechMoran\n• The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup — Crunchbase News\n• Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — Crunchbase News\n• StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 — TechCrunch",
+  "digest": "• Africa’s Quiet Venture-Backed Startup Reckoning in 2026 — Launch Base Africa\n• Woli Arole Launches Ourmonee, A Fintech for Nigerian SMEs that Combines Savings, Asset Funding and Investment — Techpoint Africa\n• Starlink Upstaged By Rival As Amazon Closes In On Elusive Licence In South Africa — WeeTracker\n• Egyptian gaming startup Eldera raises pre-seed funding round — Disrupt Africa\n• Why exits are portfolio optimisation, not unicorn hunting — Disrupt Africa\n• The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup — Crunchbase News\n• Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — Crunchbase News\n• StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
