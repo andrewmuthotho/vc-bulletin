@@ -1,15 +1,8 @@
 {
   "date_label": "Mon 14 Dec",
-  "updated": "21:00 EAT, Mon 14 Dec 2026",
+  "updated": "23:03 EAT, Mon 14 Dec 2026",
   "count": 9,
   "items": [
-    {
-      "title": "Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund",
-      "source": "WeeTracker",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUFRGeE9KYjg5TFE0VHdRb3J3Wk0zaEVHbmZMSGZHUkh4eDB6aEpMTVN1RU96QXlhSVo0YVhIWmhTUlduUUhmQ25Jd29XUUlTYmsxWTJZSk4yNVl3cG9OaV9qZHByR2lQRVVSajZSSXZoSktlbzVnRHc2VnRjMlRjc3A0em93N2s0WlVv?oc=5",
-      "region": "africa",
-      "age": "Mon 18:33"
-    },
     {
       "title": "NALA acquires FCA-authorised UK payment institution Mon Remit",
       "source": "Disrupt Africa",
@@ -25,11 +18,18 @@
       "age": "Mon 15:12"
     },
     {
+      "title": "Tanzanian-Founded Fintech NALA Acquires UK Payments Firm MonRemit In First Acquisition",
+      "source": "WeeTracker",
+      "link": "https://weetracker.com/2026/12/14/nala-acquires-monremit-uk-payments-firm/",
+      "region": "africa",
+      "age": "Mon 14:21"
+    },
+    {
       "title": "Egyptian Gaming Studio Eldera Raises Pre-Seed Funding From KenKo Ventures",
       "source": "WeeTracker",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkbVQzYUtSOFgyN2tZam9MSkhERm1XS3Q0U1ctSWVWZ2ptMjUzWWhNRkFDbktPcTBmR0JvaFQ1S20xeWhBYkRBczFwOUh2MjhoVUVsRWtsaFVMRjFkb2twa0Nhb1F5U1B0elJwS3phejRXVWcyejd0RTkxdDVGdw?oc=5",
+      "link": "https://weetracker.com/2026/12/14/eldera-pre-seed-funding-kenko-ventures/",
       "region": "africa",
-      "age": "Mon 14:26"
+      "age": "Mon 13:49"
     },
     {
       "title": "Samsung to Acquire Modexus for $14.5 Billion in Push Into AI Data Center Market",
@@ -67,7 +67,7 @@
       "age": "Thu 16:00"
     }
   ],
-  "digest": "• Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund — WeeTracker\n• NALA acquires FCA-authorised UK payment institution Mon Remit — Disrupt Africa\n• NALA Acquires UK-Regulated Payments Firm Mon Remit After FCA Approval — TechMoran\n• Egyptian Gaming Studio Eldera Raises Pre-Seed Funding From KenKo Ventures — WeeTracker\n• Samsung to Acquire Modexus for $14.5 Billion in Push Into AI Data Center Market — TechMoran\n• Why African fund managers must prove they can return capital — Disrupt Africa\n• Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — Crunchbase News\n• StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 — TechCrunch\n• Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings — Crunchbase News",
+  "digest": "• NALA acquires FCA-authorised UK payment institution Mon Remit — Disrupt Africa\n• NALA Acquires UK-Regulated Payments Firm Mon Remit After FCA Approval — TechMoran\n• Tanzanian-Founded Fintech NALA Acquires UK Payments Firm MonRemit In First Acquisition — WeeTracker\n• Egyptian Gaming Studio Eldera Raises Pre-Seed Funding From KenKo Ventures — WeeTracker\n• Samsung to Acquire Modexus for $14.5 Billion in Push Into AI Data Center Market — TechMoran\n• Why African fund managers must prove they can return capital — Disrupt Africa\n• Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — Crunchbase News\n• StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 — TechCrunch\n• Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
