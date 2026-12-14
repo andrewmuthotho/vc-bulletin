@@ -1,49 +1,49 @@
 {
-  "date_label": "Sun 13 Dec",
-  "updated": "22:33 EAT, Sun 13 Dec 2026",
-  "count": 8,
+  "date_label": "Mon 14 Dec",
+  "updated": "21:00 EAT, Mon 14 Dec 2026",
+  "count": 9,
   "items": [
     {
-      "title": "Africa’s Quiet Venture-Backed Startup Reckoning in 2026",
-      "source": "Launch Base Africa",
-      "link": "https://launchbaseafrica.com/2026/12/11/africas-quiet-venture-backed-startup-reckoning-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=africas-quiet-venture-backed-startup-reckoning-in-2026",
-      "region": "africa",
-      "age": "Fri 23:00"
-    },
-    {
-      "title": "Woli Arole Launches Ourmonee, A Fintech for Nigerian SMEs that Combines Savings, Asset Funding and Investment",
-      "source": "Techpoint Africa",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2FyZG9HQ0E5dnlyYkZoVDM1NWk2eHlXMWl0eWMzODRpcW84OV9iRWktUUpGc0VGNzFXcjRmdGk3UE42QkFlTEVlUjFOYy1QbXBidkFVVGxSMlhjSlhsVHFfQTZhYnRJUGFhbTZoOWliQ2Y5MFJ3U3Y4RFBlcmM1cnRZZzFMQ1Fwb3U1dmlBSHJBRWxNS2pwUmhFaEs?oc=5",
-      "region": "africa",
-      "age": "Fri 17:55"
-    },
-    {
-      "title": "Starlink Upstaged By Rival As Amazon Closes In On Elusive Licence In South Africa",
+      "title": "Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund",
       "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/11/amazon-globalstar-south-africa-licence-starlink/",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUFRGeE9KYjg5TFE0VHdRb3J3Wk0zaEVHbmZMSGZHUkh4eDB6aEpMTVN1RU96QXlhSVo0YVhIWmhTUlduUUhmQ25Jd29XUUlTYmsxWTJZSk4yNVl3cG9OaV9qZHByR2lQRVVSajZSSXZoSktlbzVnRHc2VnRjMlRjc3A0em93N2s0WlVv?oc=5",
       "region": "africa",
-      "age": "Fri 14:56"
+      "age": "Mon 18:33"
     },
     {
-      "title": "Egyptian gaming startup Eldera raises pre-seed funding round",
+      "title": "NALA acquires FCA-authorised UK payment institution Mon Remit",
       "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/11/egyptian-gaming-startup-eldera-raises-pre-seed-funding-round/?utm_source=rss&utm_medium=rss&utm_campaign=egyptian-gaming-startup-eldera-raises-pre-seed-funding-round",
+      "link": "https://disruptafrica.com/2026/12/14/nala-acquires-fca-authorised-uk-payment-institution-mon-remit/?utm_source=rss&utm_medium=rss&utm_campaign=nala-acquires-fca-authorised-uk-payment-institution-mon-remit",
       "region": "africa",
-      "age": "Fri 12:00"
+      "age": "Mon 15:32"
     },
     {
-      "title": "Why exits are portfolio optimisation, not unicorn hunting",
+      "title": "NALA Acquires UK-Regulated Payments Firm Mon Remit After FCA Approval",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/14/nala-acquires-uk-regulated-payments-firm-mon-remit-after-fca-approval/",
+      "region": "africa",
+      "age": "Mon 15:12"
+    },
+    {
+      "title": "Egyptian Gaming Studio Eldera Raises Pre-Seed Funding From KenKo Ventures",
+      "source": "WeeTracker",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkbVQzYUtSOFgyN2tZam9MSkhERm1XS3Q0U1ctSWVWZ2ptMjUzWWhNRkFDbktPcTBmR0JvaFQ1S20xeWhBYkRBczFwOUh2MjhoVUVsRWtsaFVMRjFkb2twa0Nhb1F5U1B0elJwS3phejRXVWcyejd0RTkxdDVGdw?oc=5",
+      "region": "africa",
+      "age": "Mon 14:26"
+    },
+    {
+      "title": "Samsung to Acquire Modexus for $14.5 Billion in Push Into AI Data Center Market",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/14/samsung-to-acquire-modexus-for-14-5-billion-in-push-into-ai-data-center-market/",
+      "region": "africa",
+      "age": "Mon 12:36"
+    },
+    {
+      "title": "Why African fund managers must prove they can return capital",
       "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/11/why-exits-are-portfolio-optimisation-not-unicorn-hunting/?utm_source=rss&utm_medium=rss&utm_campaign=why-exits-are-portfolio-optimisation-not-unicorn-hunting",
+      "link": "https://disruptafrica.com/2026/12/14/why-african-fund-managers-must-prove-they-can-return-capital/?utm_source=rss&utm_medium=rss&utm_campaign=why-african-fund-managers-must-prove-they-can-return-capital",
       "region": "africa",
-      "age": "Fri 09:00"
-    },
-    {
-      "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
-      "region": "global",
-      "age": "Fri 21:58"
+      "age": "Mon 12:00"
     },
     {
       "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
@@ -60,14 +60,14 @@
       "age": "Fri 01:56"
     },
     {
-      "title": "",
-      "source": "",
-      "link": "",
-      "region": "",
-      "age": ""
+      "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+      "region": "global",
+      "age": "Thu 16:00"
     }
   ],
-  "digest": "• Africa’s Quiet Venture-Backed Startup Reckoning in 2026 — Launch Base Africa\n• Woli Arole Launches Ourmonee, A Fintech for Nigerian SMEs that Combines Savings, Asset Funding and Investment — Techpoint Africa\n• Starlink Upstaged By Rival As Amazon Closes In On Elusive Licence In South Africa — WeeTracker\n• Egyptian gaming startup Eldera raises pre-seed funding round — Disrupt Africa\n• Why exits are portfolio optimisation, not unicorn hunting — Disrupt Africa\n• The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup — Crunchbase News\n• Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — Crunchbase News\n• StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 — TechCrunch",
+  "digest": "• Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund — WeeTracker\n• NALA acquires FCA-authorised UK payment institution Mon Remit — Disrupt Africa\n• NALA Acquires UK-Regulated Payments Firm Mon Remit After FCA Approval — TechMoran\n• Egyptian Gaming Studio Eldera Raises Pre-Seed Funding From KenKo Ventures — WeeTracker\n• Samsung to Acquire Modexus for $14.5 Billion in Push Into AI Data Center Market — TechMoran\n• Why African fund managers must prove they can return capital — Disrupt Africa\n• Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — Crunchbase News\n• StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 — TechCrunch\n• Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
