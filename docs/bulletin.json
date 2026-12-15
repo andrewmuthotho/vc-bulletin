@@ -1,8 +1,36 @@
 {
-  "date_label": "Tue 15 Dec",
-  "updated": "00:43 EAT, Tue 15 Dec 2026",
+  "date_label": "Wed 16 Dec",
+  "updated": "01:12 EAT, Wed 16 Dec 2026",
   "count": 9,
   "items": [
+    {
+      "title": "Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/15/egypts-tuner-raises-1-5-million-to-build-testing-infrastructure-for-ai-voice-agents/",
+      "region": "africa",
+      "age": "Tue 17:19"
+    },
+    {
+      "title": "MEST Africa Invests $300,000 in Three AI Startups After First Accelerator Cohort",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/15/mest-africa-invests-300000-in-three-ai-startups-after-first-accelerator-cohort/",
+      "region": "africa",
+      "age": "Tue 12:25"
+    },
+    {
+      "title": "Why hurdle rates, European waterfalls are “albatrosses” for African VC",
+      "source": "Disrupt Africa",
+      "link": "https://disruptafrica.com/2026/12/15/why-hurdle-rates-european-waterfalls-are-albatrosses-for-african-vc/?utm_source=rss&utm_medium=rss&utm_campaign=why-hurdle-rates-european-waterfalls-are-albatrosses-for-african-vc",
+      "region": "africa",
+      "age": "Tue 12:00"
+    },
+    {
+      "title": "Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund",
+      "source": "WeeTracker",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUFRGeE9KYjg5TFE0VHdRb3J3Wk0zaEVHbmZMSGZHUkh4eDB6aEpMTVN1RU96QXlhSVo0YVhIWmhTUlduUUhmQ25Jd29XUUlTYmsxWTJZSk4yNVl3cG9OaV9qZHByR2lQRVVSajZSSXZoSktlbzVnRHc2VnRjMlRjc3A0em93N2s0WlVv?oc=5",
+      "region": "africa",
+      "age": "Mon 18:43"
+    },
     {
       "title": "NALA acquires FCA-authorised UK payment institution Mon Remit",
       "source": "Disrupt Africa",
@@ -11,63 +39,35 @@
       "age": "Mon 15:32"
     },
     {
-      "title": "NALA Acquires UK-Regulated Payments Firm Mon Remit After FCA Approval",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/14/nala-acquires-uk-regulated-payments-firm-mon-remit-after-fca-approval/",
-      "region": "africa",
-      "age": "Mon 15:12"
-    },
-    {
-      "title": "Tanzanian-Founded Fintech NALA Acquires UK Payments Firm MonRemit In First Acquisition",
-      "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/14/nala-acquires-monremit-uk-payments-firm/",
-      "region": "africa",
-      "age": "Mon 14:21"
-    },
-    {
       "title": "Egyptian Gaming Studio Eldera Raises Pre-Seed Funding From KenKo Ventures",
       "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/14/eldera-pre-seed-funding-kenko-ventures/",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkbVQzYUtSOFgyN2tZam9MSkhERm1XS3Q0U1ctSWVWZ2ptMjUzWWhNRkFDbktPcTBmR0JvaFQ1S20xeWhBYkRBczFwOUh2MjhoVUVsRWtsaFVMRjFkb2twa0Nhb1F5U1B0elJwS3phejRXVWcyejd0RTkxdDVGdw?oc=5",
       "region": "africa",
-      "age": "Mon 13:49"
+      "age": "Mon 14:26"
     },
     {
-      "title": "Samsung to Acquire Modexus for $14.5 Billion in Push Into AI Data Center Market",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/14/samsung-to-acquire-modexus-for-14-5-billion-in-push-into-ai-data-center-market/",
-      "region": "africa",
-      "age": "Mon 12:36"
-    },
-    {
-      "title": "Why African fund managers must prove they can return capital",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/14/why-african-fund-managers-must-prove-they-can-return-capital/?utm_source=rss&utm_medium=rss&utm_campaign=why-african-fund-managers-must-prove-they-can-return-capital",
-      "region": "africa",
-      "age": "Mon 12:00"
-    },
-    {
-      "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
+      "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
       "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
+      "link": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
       "region": "global",
-      "age": "Fri 15:00"
+      "age": "Tue 22:09"
     },
     {
-      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+      "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
       "region": "global",
-      "age": "Fri 01:56"
+      "age": "Tue 21:44"
     },
     {
-      "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+      "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
       "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+      "link": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
       "region": "global",
-      "age": "Thu 16:00"
+      "age": "Mon 15:00"
     }
   ],
-  "digest": "• NALA acquires FCA-authorised UK payment institution Mon Remit — Disrupt Africa\n• NALA Acquires UK-Regulated Payments Firm Mon Remit After FCA Approval — TechMoran\n• Tanzanian-Founded Fintech NALA Acquires UK Payments Firm MonRemit In First Acquisition — WeeTracker\n• Egyptian Gaming Studio Eldera Raises Pre-Seed Funding From KenKo Ventures — WeeTracker\n• Samsung to Acquire Modexus for $14.5 Billion in Push Into AI Data Center Market — TechMoran\n• Why African fund managers must prove they can return capital — Disrupt Africa\n• Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? — Crunchbase News\n• StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 — TechCrunch\n• Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings — Crunchbase News",
+  "digest": "• Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents — TechMoran\n• MEST Africa Invests $300,000 in Three AI Startups After First Accelerator Cohort — TechMoran\n• Why hurdle rates, European waterfalls are “albatrosses” for African VC — Disrupt Africa\n• Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund — WeeTracker\n• NALA acquires FCA-authorised UK payment institution Mon Remit — Disrupt Africa\n• Egyptian Gaming Studio Eldera Raises Pre-Seed Funding From KenKo Ventures — WeeTracker\n• Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal — Crunchbase News\n• As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund — TechCrunch\n• Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027 — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
