@@ -1,8 +1,15 @@
 {
   "date_label": "Wed 16 Dec",
-  "updated": "02:52 EAT, Wed 16 Dec 2026",
+  "updated": "03:47 EAT, Wed 16 Dec 2026",
   "count": 9,
   "items": [
+    {
+      "title": "Grey’s Paycheck hits $1 million one month after launch as it courts foreign salary earners",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/12/15/greys-paycheck-hits-1-million/",
+      "region": "africa",
+      "age": "Tue 20:37"
+    },
     {
       "title": "Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents",
       "source": "TechMoran",
@@ -25,25 +32,25 @@
       "age": "Tue 12:00"
     },
     {
-      "title": "Kenafric Group Commits USD 10 M To African Consumer Startup Fund",
-      "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/14/kenafric-group-10m-african-consumer-startup-fund/",
-      "region": "africa",
-      "age": "Mon 18:38"
-    },
-    {
-      "title": "NALA acquires FCA-authorised UK payment institution Mon Remit",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/14/nala-acquires-fca-authorised-uk-payment-institution-mon-remit/?utm_source=rss&utm_medium=rss&utm_campaign=nala-acquires-fca-authorised-uk-payment-institution-mon-remit",
-      "region": "africa",
-      "age": "Mon 15:32"
-    },
-    {
       "title": "Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund",
       "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/14/greenwheels-africa-12m-debt-africa-go-green-fund/",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUFRGeE9KYjg5TFE0VHdRb3J3Wk0zaEVHbmZMSGZHUkh4eDB6aEpMTVN1RU96QXlhSVo0YVhIWmhTUlduUUhmQ25Jd29XUUlTYmsxWTJZSk4yNVl3cG9OaV9qZHByR2lQRVVSajZSSXZoSktlbzVnRHc2VnRjMlRjc3A0em93N2s0WlVv?oc=5",
       "region": "africa",
-      "age": "Mon 15:07"
+      "age": "Mon 18:43"
+    },
+    {
+      "title": "Tanzanian-Founded Fintech NALA Acquires UK Payments Firm MonRemit In First Acquisition",
+      "source": "WeeTracker",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYXBybm5udFdKaHd1eDZ2Q2U0MFRkT3BoTTNSbkozd2M3MnNwTWE4ZG1lWXRJX1RBZEtLcGlhTjR5YXdGc0ZMaFZjSjZoZWYyTDJJNk9oOHN2ZVplN3VaXzRCQVB4UmNSYnR4S1otY2ZRQkpiUHlsQlVmM3lXYVE?oc=5",
+      "region": "africa",
+      "age": "Mon 18:04"
+    },
+    {
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "region": "global",
+      "age": "Wed 03:30"
     },
     {
       "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
@@ -58,16 +65,9 @@
       "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
       "region": "global",
       "age": "Tue 21:44"
-    },
-    {
-      "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
-      "region": "global",
-      "age": "Mon 15:00"
     }
   ],
-  "digest": "• Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents — TechMoran\n• MEST Africa Invests $300,000 in Three AI Startups After First Accelerator Cohort — TechMoran\n• Why hurdle rates, European waterfalls are “albatrosses” for African VC — Disrupt Africa\n• Kenafric Group Commits USD 10 M To African Consumer Startup Fund — WeeTracker\n• NALA acquires FCA-authorised UK payment institution Mon Remit — Disrupt Africa\n• Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund — WeeTracker\n• Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal — Crunchbase News\n• As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund — TechCrunch\n• Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027 — Crunchbase News",
+  "digest": "• Grey’s Paycheck hits $1 million one month after launch as it courts foreign salary earners — TechCabal\n• Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents — TechMoran\n• MEST Africa Invests $300,000 in Three AI Startups After First Accelerator Cohort — TechMoran\n• Why hurdle rates, European waterfalls are “albatrosses” for African VC — Disrupt Africa\n• Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund — WeeTracker\n• Tanzanian-Founded Fintech NALA Acquires UK Payments Firm MonRemit In First Acquisition — WeeTracker\n• Three former Sequoia investors raise $335M to make 20 bets on Indian founders — TechCrunch\n• Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal — Crunchbase News\n• As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
