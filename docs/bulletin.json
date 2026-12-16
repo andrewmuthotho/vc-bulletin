@@ -1,14 +1,14 @@
 {
   "date_label": "Wed 16 Dec",
-  "updated": "17:55 EAT, Wed 16 Dec 2026",
+  "updated": "18:40 EAT, Wed 16 Dec 2026",
   "count": 9,
   "items": [
     {
-      "title": "Agrails Raises $3.2 Million to Expand AI-Powered Insurance Across Africa",
+      "title": "Egypt’s Axis Raises $34.5 Million Series A to Expand Digital Payments & Financial Services",
       "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/16/agrails-raises-3-2-million-to-expand-ai-powered-insurance-across-africa/",
+      "link": "https://techmoran.com/2026/12/16/egypts-axis-raises-34-5-million-series-a-to-expand-digital-payments-financial-services/",
       "region": "africa",
-      "age": "Wed 13:38"
+      "age": "Wed 18:31"
     },
     {
       "title": "Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion",
@@ -46,6 +46,13 @@
       "age": "Tue 17:19"
     },
     {
+      "title": "Orange Collective has a new playbook for AI-native venture capital",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+      "region": "global",
+      "age": "Wed 18:15"
+    },
+    {
       "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
       "source": "Crunchbase News",
       "link": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
@@ -58,16 +65,9 @@
       "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
       "region": "global",
       "age": "Wed 03:30"
-    },
-    {
-      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-      "region": "global",
-      "age": "Tue 21:44"
     }
   ],
-  "digest": "• Agrails Raises $3.2 Million to Expand AI-Powered Insurance Across Africa — TechMoran\n• Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion — TechCabal\n• Egypt's Bokra raises $7.4M pre-series A, eyes Nigeria — The Condia\n• Egyptian Islamic fintech Bokra raises $7.4m pre-Series A round ahead of Nigeria launch — Disrupt Africa\n• Egyptian Fintech Bokra Raises $7.4m to Take Asset-Backed Islamic Finance to Nigeria — Launch Base Africa\n• Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents — TechMoran\n• New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard — Crunchbase News\n• Three former Sequoia investors raise $335M to make 20 bets on Indian founders — TechCrunch\n• As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund — TechCrunch",
+  "digest": "• Egypt’s Axis Raises $34.5 Million Series A to Expand Digital Payments & Financial Services — TechMoran\n• Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion — TechCabal\n• Egypt's Bokra raises $7.4M pre-series A, eyes Nigeria — The Condia\n• Egyptian Islamic fintech Bokra raises $7.4m pre-Series A round ahead of Nigeria launch — Disrupt Africa\n• Egyptian Fintech Bokra Raises $7.4m to Take Asset-Backed Islamic Finance to Nigeria — Launch Base Africa\n• Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents — TechMoran\n• Orange Collective has a new playbook for AI-native venture capital — TechCrunch\n• New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard — Crunchbase News\n• Three former Sequoia investors raise $335M to make 20 bets on Indian founders — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
