@@ -1,14 +1,42 @@
 {
   "date_label": "Wed 16 Dec",
-  "updated": "03:47 EAT, Wed 16 Dec 2026",
+  "updated": "16:45 EAT, Wed 16 Dec 2026",
   "count": 9,
   "items": [
     {
-      "title": "Grey’s Paycheck hits $1 million one month after launch as it courts foreign salary earners",
-      "source": "TechCabal",
-      "link": "https://techcabal.com/2026/12/15/greys-paycheck-hits-1-million/",
+      "title": "Agrails Raises $3.2 Million to Expand AI-Powered Insurance Across Africa",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/16/agrails-raises-3-2-million-to-expand-ai-powered-insurance-across-africa/",
       "region": "africa",
-      "age": "Tue 20:37"
+      "age": "Wed 13:38"
+    },
+    {
+      "title": "Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/12/16/bokra-raises-7-4-million-eyes-nigeria/",
+      "region": "africa",
+      "age": "Wed 13:08"
+    },
+    {
+      "title": "Egypt's Bokra raises $7.4M pre-series A, eyes Nigeria",
+      "source": "The Condia",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mN0Y3Sk56U0tsMWtlQ1RqM283bmhkSWZZVTE3cUhIQmk5dDFVcFlZMjRqbENPQlZFc0lxNGFobWVvQ3YyQkhMbV9GSmZiRERpT3FhRW5NVVlCaHZLQ3RYUU92NXh4WGlteXVOb3V3NmQ4RHZh?oc=5",
+      "region": "africa",
+      "age": "Wed 13:08"
+    },
+    {
+      "title": "Egyptian Islamic fintech Bokra raises $7.4m pre-Series A round ahead of Nigeria launch",
+      "source": "Disrupt Africa",
+      "link": "https://disruptafrica.com/2026/12/16/egyptian-islamic-fintech-bokra-raises-7-4m-pre-series-a-round-ahead-of-nigeria-launch/?utm_source=rss&utm_medium=rss&utm_campaign=egyptian-islamic-fintech-bokra-raises-7-4m-pre-series-a-round-ahead-of-nigeria-launch",
+      "region": "africa",
+      "age": "Wed 13:01"
+    },
+    {
+      "title": "Egyptian Fintech Bokra Raises $7.4m to Take Asset-Backed Islamic Finance to Nigeria",
+      "source": "Launch Base Africa",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa0FnTDlsdEd4U1FUTlZXTzBfX3Njc0psbGFLbl9mNl9Kbk9ZZ2Q4cl9EZEZRQ0dLV1FVb283d0phLTQ2ZDVRQkU5WUFLbXV6ajc3aC0yUTlxZXQ4akc1OFRhRkk4dkNKbkpmM2lLZW9vdVZsUDhwR1d6WVplNmhJRktfSUZVbjE0UGZKVWJyOWhqMVhSUC1ELWpLdUg5TlBYUW9RNEc5RWx5Mmp5VElTUkloVDluS1NpVG1lMnRtbFg?oc=5",
+      "region": "africa",
+      "age": "Wed 08:20"
     },
     {
       "title": "Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents",
@@ -18,32 +46,11 @@
       "age": "Tue 17:19"
     },
     {
-      "title": "MEST Africa Invests $300,000 in Three AI Startups After First Accelerator Cohort",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/15/mest-africa-invests-300000-in-three-ai-startups-after-first-accelerator-cohort/",
-      "region": "africa",
-      "age": "Tue 12:25"
-    },
-    {
-      "title": "Why hurdle rates, European waterfalls are “albatrosses” for African VC",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/15/why-hurdle-rates-european-waterfalls-are-albatrosses-for-african-vc/?utm_source=rss&utm_medium=rss&utm_campaign=why-hurdle-rates-european-waterfalls-are-albatrosses-for-african-vc",
-      "region": "africa",
-      "age": "Tue 12:00"
-    },
-    {
-      "title": "Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund",
-      "source": "WeeTracker",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUFRGeE9KYjg5TFE0VHdRb3J3Wk0zaEVHbmZMSGZHUkh4eDB6aEpMTVN1RU96QXlhSVo0YVhIWmhTUlduUUhmQ25Jd29XUUlTYmsxWTJZSk4yNVl3cG9OaV9qZHByR2lQRVVSajZSSXZoSktlbzVnRHc2VnRjMlRjc3A0em93N2s0WlVv?oc=5",
-      "region": "africa",
-      "age": "Mon 18:43"
-    },
-    {
-      "title": "Tanzanian-Founded Fintech NALA Acquires UK Payments Firm MonRemit In First Acquisition",
-      "source": "WeeTracker",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYXBybm5udFdKaHd1eDZ2Q2U0MFRkT3BoTTNSbkozd2M3MnNwTWE4ZG1lWXRJX1RBZEtLcGlhTjR5YXdGc0ZMaFZjSjZoZWYyTDJJNk9oOHN2ZVplN3VaXzRCQVB4UmNSYnR4S1otY2ZRQkpiUHlsQlVmM3lXYVE?oc=5",
-      "region": "africa",
-      "age": "Mon 18:04"
+      "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+      "region": "global",
+      "age": "Wed 15:00"
     },
     {
       "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
@@ -53,13 +60,6 @@
       "age": "Wed 03:30"
     },
     {
-      "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
-      "region": "global",
-      "age": "Tue 22:09"
-    },
-    {
       "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
@@ -67,7 +67,7 @@
       "age": "Tue 21:44"
     }
   ],
-  "digest": "• Grey’s Paycheck hits $1 million one month after launch as it courts foreign salary earners — TechCabal\n• Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents — TechMoran\n• MEST Africa Invests $300,000 in Three AI Startups After First Accelerator Cohort — TechMoran\n• Why hurdle rates, European waterfalls are “albatrosses” for African VC — Disrupt Africa\n• Greenwheels Africa Secures USD 12 M Debt From Africa Go Green Fund — WeeTracker\n• Tanzanian-Founded Fintech NALA Acquires UK Payments Firm MonRemit In First Acquisition — WeeTracker\n• Three former Sequoia investors raise $335M to make 20 bets on Indian founders — TechCrunch\n• Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal — Crunchbase News\n• As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund — TechCrunch",
+  "digest": "• Agrails Raises $3.2 Million to Expand AI-Powered Insurance Across Africa — TechMoran\n• Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion — TechCabal\n• Egypt's Bokra raises $7.4M pre-series A, eyes Nigeria — The Condia\n• Egyptian Islamic fintech Bokra raises $7.4m pre-Series A round ahead of Nigeria launch — Disrupt Africa\n• Egyptian Fintech Bokra Raises $7.4m to Take Asset-Backed Islamic Finance to Nigeria — Launch Base Africa\n• Egypt’s Tuner Raises $1.5 Million to Build Testing Infrastructure for AI Voice Agents — TechMoran\n• New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard — Crunchbase News\n• Three former Sequoia investors raise $335M to make 20 bets on Indian founders — TechCrunch\n• As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
