@@ -1,8 +1,36 @@
 {
-  "date_label": "Thu 17 Dec",
-  "updated": "14:17 EAT, Thu 17 Dec 2026",
+  "date_label": "Fri 18 Dec",
+  "updated": "11:51 EAT, Fri 18 Dec 2026",
   "count": 9,
   "items": [
+    {
+      "title": "Nigeria, Ghana named in Block’s $964m Cash App fraud case",
+      "source": "The Condia",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSQnY3di14eE1FMm1wU0Fyc1NtX3g5bFZEYU5GRk1fSjRPQl9EcmdkR3hJYVF1b1NxbzgxUTdkUVF3WmhETmswQTRhVjdLTjh4cFdWaTZ3bFZNMXlVRUFFcUxVT2NyRzg?oc=5",
+      "region": "africa",
+      "age": "Fri 11:03"
+    },
+    {
+      "title": "Villgro Africa Exits Zuri Health in Rare African Healthtech Buyback Deal",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/17/villgro-africa-exits-zuri-health-in-rare-african-healthtech-buyback-deal/",
+      "region": "africa",
+      "age": "Thu 19:41"
+    },
+    {
+      "title": "Egyptian Fintech Axis Pay Raises USD 34.5 M Series A Led By EBRD",
+      "source": "WeeTracker",
+      "link": "https://weetracker.com/2026/12/17/egyptian-fintech-axis-pay-raises-usd-34-5-m-series-a-led-by-ebrd/",
+      "region": "africa",
+      "age": "Thu 15:27"
+    },
+    {
+      "title": "Egyptian Fintech Bokra Raises USD 7.4 M Pre-Series A To Expand Into Nigeria",
+      "source": "WeeTracker",
+      "link": "https://weetracker.com/2026/12/17/egyptian-fintech-bokra-raises-usd-7-4-m-pre-series-a-to-expand-into-nigeria/",
+      "region": "africa",
+      "age": "Thu 15:12"
+    },
     {
       "title": "Egyptian fintech Axis raises $34.5m Series A funding to drive growth",
       "source": "Disrupt Africa",
@@ -11,63 +39,35 @@
       "age": "Thu 13:59"
     },
     {
-      "title": "Egypt’s Bokra Raises $7.4 Million to Expand Sharia-Compliant Investment Products Across Africa",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/16/egypts-bokra-raises-7-4-million-to-expand-sharia-compliant-investment-products-across-africa/",
-      "region": "africa",
-      "age": "Wed 18:43"
-    },
-    {
-      "title": "Egypt’s Axis Raises $34.5 Million Series A to Expand Digital Payments & Financial Services",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/16/egypts-axis-raises-34-5-million-series-a-to-expand-digital-payments-financial-services/",
-      "region": "africa",
-      "age": "Wed 18:31"
-    },
-    {
-      "title": "Egyptian fintech Axis raises $34.5 million Series A to take on telecom wallets",
-      "source": "The Condia",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vX1hRZWZwUXlHd3d1YUItcDdHT2lldkJPWXdYRTVJRUVtM1Fld05HSmNkalcxcTktZ3FkblVCZXkzU1Zma19lMlNXNEFVcHd6MmpCX0pwQmlrQWk2?oc=5",
-      "region": "africa",
-      "age": "Wed 16:14"
-    },
-    {
-      "title": "Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion",
-      "source": "TechCabal",
-      "link": "https://techcabal.com/2026/12/16/bokra-raises-7-4-million-eyes-nigeria/",
-      "region": "africa",
-      "age": "Wed 13:08"
-    },
-    {
-      "title": "Egyptian Islamic fintech Bokra raises $7.4m pre-Series A round ahead of Nigeria launch",
+      "title": "develoPPP Ventures launches in Egypt with Flat6Labs, offering $107k in non-dilutive funding",
       "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/16/egyptian-islamic-fintech-bokra-raises-7-4m-pre-series-a-round-ahead-of-nigeria-launch/?utm_source=rss&utm_medium=rss&utm_campaign=egyptian-islamic-fintech-bokra-raises-7-4m-pre-series-a-round-ahead-of-nigeria-launch",
+      "link": "https://disruptafrica.com/2026/12/17/developpp-ventures-launches-in-egypt-with-flat6labs-offering-107k-in-non-dilutive-funding/?utm_source=rss&utm_medium=rss&utm_campaign=developpp-ventures-launches-in-egypt-with-flat6labs-offering-107k-in-non-dilutive-funding",
       "region": "africa",
-      "age": "Wed 13:01"
+      "age": "Thu 10:00"
     },
     {
-      "title": "Orange Collective has a new playbook for AI-native venture capital",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-      "region": "global",
-      "age": "Wed 18:15"
-    },
-    {
-      "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+      "title": "Why This VC Plans His Exit Before He Even Invests",
       "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+      "link": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
       "region": "global",
-      "age": "Wed 15:00"
+      "age": "Thu 15:00"
     },
     {
-      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
       "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
       "region": "global",
-      "age": "Wed 03:30"
+      "age": "Thu 01:40"
+    },
+    {
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "region": "global",
+      "age": "Thu 00:51"
     }
   ],
-  "digest": "• Egyptian fintech Axis raises $34.5m Series A funding to drive growth — Disrupt Africa\n• Egypt’s Bokra Raises $7.4 Million to Expand Sharia-Compliant Investment Products Across Africa — TechMoran\n• Egypt’s Axis Raises $34.5 Million Series A to Expand Digital Payments & Financial Services — TechMoran\n• Egyptian fintech Axis raises $34.5 million Series A to take on telecom wallets — The Condia\n• Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion — TechCabal\n• Egyptian Islamic fintech Bokra raises $7.4m pre-Series A round ahead of Nigeria launch — Disrupt Africa\n• Orange Collective has a new playbook for AI-native venture capital — TechCrunch\n• New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard — Crunchbase News\n• Three former Sequoia investors raise $335M to make 20 bets on Indian founders — TechCrunch",
+  "digest": "• Nigeria, Ghana named in Block’s $964m Cash App fraud case — The Condia\n• Villgro Africa Exits Zuri Health in Rare African Healthtech Buyback Deal — TechMoran\n• Egyptian Fintech Axis Pay Raises USD 34.5 M Series A Led By EBRD — WeeTracker\n• Egyptian Fintech Bokra Raises USD 7.4 M Pre-Series A To Expand Into Nigeria — WeeTracker\n• Egyptian fintech Axis raises $34.5m Series A funding to drive growth — Disrupt Africa\n• develoPPP Ventures launches in Egypt with Flat6Labs, offering $107k in non-dilutive funding — Disrupt Africa\n• Why This VC Plans His Exit Before He Even Invests — Crunchbase News\n• Fintech VC Ribbit Capital eyes $1.5B across 3 new funds — TechCrunch\n• Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
