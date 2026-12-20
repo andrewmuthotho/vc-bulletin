@@ -1,6 +1,6 @@
 {
   "date_label": "Sun 20 Dec",
-  "updated": "11:45 EAT, Sun 20 Dec 2026",
+  "updated": "12:45 EAT, Sun 20 Dec 2026",
   "count": 9,
   "items": [
     {
@@ -46,13 +46,6 @@
       "age": "Thu 13:59"
     },
     {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "region": "global",
-      "age": "Sat 02:43"
-    },
-    {
       "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
@@ -60,14 +53,21 @@
       "age": "Sat 01:30"
     },
     {
-      "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+      "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
       "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+      "link": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
       "region": "global",
-      "age": "Fri 23:53"
+      "age": "Fri 15:00"
+    },
+    {
+      "title": "Why This VC Plans His Exit Before He Even Invests",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
+      "region": "global",
+      "age": "Thu 15:00"
     }
   ],
-  "digest": "• The Future of Female Founders in African Venture Capital — The Condia\n• How female founders can build successful startups without VC funding — The Condia\n• In African fundraising, the first close is the number that matters — Disrupt Africa\n• Egyptian Fintech Axis Pay Raises USD 34.5 M Series A Led By EBRD — WeeTracker\n• Egyptian Fintech Bokra Raises USD 7.4 M Pre-Series A To Expand Into Nigeria — WeeTracker\n• Egyptian fintech Axis raises $34.5m Series A funding to drive growth — Disrupt Africa\n• a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse — TechCrunch\n• Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates — TechCrunch\n• The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup — Crunchbase News",
+  "digest": "• The Future of Female Founders in African Venture Capital — The Condia\n• How female founders can build successful startups without VC funding — The Condia\n• In African fundraising, the first close is the number that matters — Disrupt Africa\n• Egyptian Fintech Axis Pay Raises USD 34.5 M Series A Led By EBRD — WeeTracker\n• Egyptian Fintech Bokra Raises USD 7.4 M Pre-Series A To Expand Into Nigeria — WeeTracker\n• Egyptian fintech Axis raises $34.5m Series A funding to drive growth — Disrupt Africa\n• Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates — TechCrunch\n• How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick — Crunchbase News\n• Why This VC Plans His Exit Before He Even Invests — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
