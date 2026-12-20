@@ -1,7 +1,7 @@
 {
-  "date_label": "Sat 19 Dec",
-  "updated": "13:21 EAT, Sat 19 Dec 2026",
-  "count": 8,
+  "date_label": "Sun 20 Dec",
+  "updated": "11:45 EAT, Sun 20 Dec 2026",
+  "count": 9,
   "items": [
     {
       "title": "The Future of Female Founders in African Venture Capital",
@@ -18,25 +18,39 @@
       "age": "Fri 14:08"
     },
     {
-      "title": "Africa’s climate-tech boom in 2026 was built on a handful of big deals",
-      "source": "TechCabal",
-      "link": "https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom/",
-      "region": "africa",
-      "age": "Fri 13:15"
-    },
-    {
-      "title": "Paras Patel’s journey from a freezing warehouse in UK to Watu",
-      "source": "TechCabal",
-      "link": "https://techcabal.com/2026/12/18/paras-patel-journey-uk-watu/",
-      "region": "africa",
-      "age": "Fri 12:52"
-    },
-    {
       "title": "In African fundraising, the first close is the number that matters",
       "source": "Disrupt Africa",
       "link": "https://disruptafrica.com/2026/12/18/in-african-fundraising-the-first-close-is-the-number-that-matters/?utm_source=rss&utm_medium=rss&utm_campaign=in-african-fundraising-the-first-close-is-the-number-that-matters",
       "region": "africa",
       "age": "Fri 12:00"
+    },
+    {
+      "title": "Egyptian Fintech Axis Pay Raises USD 34.5 M Series A Led By EBRD",
+      "source": "WeeTracker",
+      "link": "https://weetracker.com/2026/12/17/egyptian-fintech-axis-pay-raises-usd-34-5-m-series-a-led-by-ebrd/",
+      "region": "africa",
+      "age": "Thu 15:27"
+    },
+    {
+      "title": "Egyptian Fintech Bokra Raises USD 7.4 M Pre-Series A To Expand Into Nigeria",
+      "source": "WeeTracker",
+      "link": "https://weetracker.com/2026/12/17/egyptian-fintech-bokra-raises-usd-7-4-m-pre-series-a-to-expand-into-nigeria/",
+      "region": "africa",
+      "age": "Thu 15:12"
+    },
+    {
+      "title": "Egyptian fintech Axis raises $34.5m Series A funding to drive growth",
+      "source": "Disrupt Africa",
+      "link": "https://disruptafrica.com/2026/12/17/egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth/?utm_source=rss&utm_medium=rss&utm_campaign=egyptian-fintech-axis-raises-34-5m-series-a-funding-to-drive-growth",
+      "region": "africa",
+      "age": "Thu 13:59"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "region": "global",
+      "age": "Sat 02:43"
     },
     {
       "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
@@ -51,23 +65,9 @@
       "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
       "region": "global",
       "age": "Fri 23:53"
-    },
-    {
-      "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
-      "region": "global",
-      "age": "Fri 15:00"
-    },
-    {
-      "title": "",
-      "source": "",
-      "link": "",
-      "region": "",
-      "age": ""
     }
   ],
-  "digest": "• The Future of Female Founders in African Venture Capital — The Condia\n• How female founders can build successful startups without VC funding — The Condia\n• Africa’s climate-tech boom in 2026 was built on a handful of big deals — TechCabal\n• Paras Patel’s journey from a freezing warehouse in UK to Watu — TechCabal\n• In African fundraising, the first close is the number that matters — Disrupt Africa\n• Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates — TechCrunch\n• The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup — Crunchbase News\n• How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick — Crunchbase News",
+  "digest": "• The Future of Female Founders in African Venture Capital — The Condia\n• How female founders can build successful startups without VC funding — The Condia\n• In African fundraising, the first close is the number that matters — Disrupt Africa\n• Egyptian Fintech Axis Pay Raises USD 34.5 M Series A Led By EBRD — WeeTracker\n• Egyptian Fintech Bokra Raises USD 7.4 M Pre-Series A To Expand Into Nigeria — WeeTracker\n• Egyptian fintech Axis raises $34.5m Series A funding to drive growth — Disrupt Africa\n• a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse — TechCrunch\n• Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates — TechCrunch\n• The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
