@@ -1,8 +1,15 @@
 {
   "date_label": "Mon 21 Dec",
-  "updated": "14:14 EAT, Mon 21 Dec 2026",
+  "updated": "15:23 EAT, Mon 21 Dec 2026",
   "count": 9,
   "items": [
+    {
+      "title": "Africa must build shared infrastructure to own its AI future",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/12/21/africa-needs-regional-corridors-scale-ai/",
+      "region": "africa",
+      "age": "Mon 13:00"
+    },
     {
       "title": "Nigerian startup Grey’s salary account Paycheck processes $1m in first month",
       "source": "Disrupt Africa",
@@ -32,18 +39,18 @@
       "age": "Mon 08:20"
     },
     {
-      "title": "The Future of Female Founders in African Venture Capital",
-      "source": "The Condia",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EZjJSUU5xZ0ZRd0RSSS00NGJla1RIS0s4T0R5MURNRzB6TDBqN3JRUUF4SjJsczR5Q0RwdHc4MkF0WDRHZlUyZjJETDYxb3JFdHBQc3ktQXctcXhOMndFQmpfeDV1UENaRzRvOHZxekFDTFhza2c?oc=5",
+      "title": "The Next Wave: African tech ran out of excuses in 2026",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/12/20/african-tech-ran-out-of-excuses-2026/",
       "region": "africa",
-      "age": "Fri 23:10"
+      "age": "Sun 17:07"
     },
     {
-      "title": "Tunisia's Tech Founders, Investors & Startups",
-      "source": "The Condia",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYN2x5cm95MV9GNnBmWkphaVNGRmIycFdqVndtYkhKbEU1QXZabU4wbnRMVDlidHBRajcyYVFHckNjOUsyRE9xTFJjNkNfNmc?oc=5",
-      "region": "africa",
-      "age": "Fri 18:30"
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "region": "global",
+      "age": "Sat 02:43"
     },
     {
       "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
@@ -58,16 +65,9 @@
       "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
       "region": "global",
       "age": "Fri 23:53"
-    },
-    {
-      "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
-      "region": "global",
-      "age": "Fri 15:00"
     }
   ],
-  "digest": "• Nigerian startup Grey’s salary account Paycheck processes $1m in first month — Disrupt Africa\n• 12 African startups that stood out in 2026 — Disrupt Africa\n• After a 3.35x Exit, Algeria’s State VC Is Tripling to $53M to Plug the Series B Gap — Launch Base Africa\n• Licences Arrived, Venture Dried Up: The New Math for WAEMU Payments Fintechs — Launch Base Africa\n• The Future of Female Founders in African Venture Capital — The Condia\n• Tunisia's Tech Founders, Investors & Startups — The Condia\n• Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates — TechCrunch\n• The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup — Crunchbase News\n• How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick — Crunchbase News",
+  "digest": "• Africa must build shared infrastructure to own its AI future — TechCabal\n• Nigerian startup Grey’s salary account Paycheck processes $1m in first month — Disrupt Africa\n• 12 African startups that stood out in 2026 — Disrupt Africa\n• After a 3.35x Exit, Algeria’s State VC Is Tripling to $53M to Plug the Series B Gap — Launch Base Africa\n• Licences Arrived, Venture Dried Up: The New Math for WAEMU Payments Fintechs — Launch Base Africa\n• The Next Wave: African tech ran out of excuses in 2026 — TechCabal\n• a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse — TechCrunch\n• Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates — TechCrunch\n• The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
