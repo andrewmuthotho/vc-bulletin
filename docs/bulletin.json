@@ -1,8 +1,15 @@
 {
   "date_label": "Tue 22 Dec",
-  "updated": "12:35 EAT, Tue 22 Dec 2026",
+  "updated": "13:50 EAT, Tue 22 Dec 2026",
   "count": 9,
   "items": [
+    {
+      "title": "Nigeria’s Omni Acquires Pika Insights To Strengthen Retail Data Business",
+      "source": "WeeTracker",
+      "link": "https://weetracker.com/2026/12/22/nigerias-omni-acquires-pika-insights-to-strengthen-retail-data-business/",
+      "region": "africa",
+      "age": "Tue 13:45"
+    },
     {
       "title": "KCB completes Pesapal stake acquisition to build an end-to-end East African payments stack",
       "source": "Techpoint Africa",
@@ -16,13 +23,6 @@
       "link": "https://disruptafrica.com/2026/12/22/5-of-the-best-african-accelerator-programmes-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-of-the-best-african-accelerator-programmes-in-2026",
       "region": "africa",
       "age": "Tue 09:00"
-    },
-    {
-      "title": "KCB Group Completes Minority Stake Purchase in Payments Firm Pesapal",
-      "source": "Launch Base Africa",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXc0XzlIa09SMkJNbUJHOHM3Q1FYQ2t5ZlpveDN3LTl3bkdRV2Q4WnRodzZobTFNbnFKV3Rsdk1nNll6eFAwTzh0SmdFOWRhNXdjeEZkbFpnaHIwRThrRGFGQlV5TTBHSTI1eDRaQktqWXRqZDBXZEFSd1lUUVNGZTZqY3o1RjVYUEtmal8tWXA1U2VUbVpoYURRRFlSdllDZGFpN0ZRTmZwTzh5SFE?oc=5",
-      "region": "africa",
-      "age": "Tue 08:30"
     },
     {
       "title": "Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers",
@@ -67,7 +67,7 @@
       "age": "Sun 19:10"
     }
   ],
-  "digest": "• KCB completes Pesapal stake acquisition to build an end-to-end East African payments stack — Techpoint Africa\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• KCB Group Completes Minority Stake Purchase in Payments Firm Pesapal — Launch Base Africa\n• Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers — TechCabal\n• Truecaller data shows South Africa gets 108 million spam calls a day — TechCabal\n• 12 African startups that stood out in 2026 — Disrupt Africa\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch\n• Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI — Crunchbase News\n• a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld — TechCrunch",
+  "digest": "• Nigeria’s Omni Acquires Pika Insights To Strengthen Retail Data Business — WeeTracker\n• KCB completes Pesapal stake acquisition to build an end-to-end East African payments stack — Techpoint Africa\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers — TechCabal\n• Truecaller data shows South Africa gets 108 million spam calls a day — TechCabal\n• 12 African startups that stood out in 2026 — Disrupt Africa\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch\n• Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI — Crunchbase News\n• a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
