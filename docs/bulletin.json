@@ -1,14 +1,14 @@
 {
   "date_label": "Tue 22 Dec",
-  "updated": "13:50 EAT, Tue 22 Dec 2026",
+  "updated": "15:10 EAT, Tue 22 Dec 2026",
   "count": 9,
   "items": [
     {
-      "title": "Nigeria’s Omni Acquires Pika Insights To Strengthen Retail Data Business",
-      "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/22/nigerias-omni-acquires-pika-insights-to-strengthen-retail-data-business/",
+      "title": "KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market",
+      "source": "TechMoran",
+      "link": "https://techmoran.com/2026/12/22/kcb-completes-pesapal-stake-acquisition-in-push-into-africas-digital-payments-market/",
       "region": "africa",
-      "age": "Tue 13:45"
+      "age": "Tue 14:36"
     },
     {
       "title": "KCB completes Pesapal stake acquisition to build an end-to-end East African payments stack",
@@ -46,6 +46,13 @@
       "age": "Mon 09:00"
     },
     {
+      "title": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
+      "source": "Crunchbase News",
+      "link": "https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/",
+      "region": "global",
+      "age": "Tue 15:00"
+    },
+    {
       "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
@@ -58,16 +65,9 @@
       "link": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
       "region": "global",
       "age": "Mon 15:00"
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "region": "global",
-      "age": "Sun 19:10"
     }
   ],
-  "digest": "• Nigeria’s Omni Acquires Pika Insights To Strengthen Retail Data Business — WeeTracker\n• KCB completes Pesapal stake acquisition to build an end-to-end East African payments stack — Techpoint Africa\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers — TechCabal\n• Truecaller data shows South Africa gets 108 million spam calls a day — TechCabal\n• 12 African startups that stood out in 2026 — Disrupt Africa\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch\n• Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI — Crunchbase News\n• a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld — TechCrunch",
+  "digest": "• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• KCB completes Pesapal stake acquisition to build an end-to-end East African payments stack — Techpoint Africa\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers — TechCabal\n• Truecaller data shows South Africa gets 108 million spam calls a day — TechCabal\n• 12 African startups that stood out in 2026 — Disrupt Africa\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch\n• Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
