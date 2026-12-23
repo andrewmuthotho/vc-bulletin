@@ -1,8 +1,15 @@
 {
   "date_label": "Wed 23 Dec",
-  "updated": "12:10 EAT, Wed 23 Dec 2026",
+  "updated": "13:58 EAT, Wed 23 Dec 2026",
   "count": 9,
   "items": [
+    {
+      "title": "KCB completes acquisition of payments firm Pesapal stake",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/12/23/kcb-group-acquires-pesapal-stake/",
+      "region": "africa",
+      "age": "Wed 12:13"
+    },
     {
       "title": "AI in African tech in 2026 – lots of noise, but who is actually making money?",
       "source": "Disrupt Africa",
@@ -16,13 +23,6 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtUXlpdVZFR0xvTC1ZR01IblRyRGhCYm93QWVfVi1PVXVFZjlaaWdpWDVnNnMweTlVbm5GNjV3MV9DX3h5ODlKakIxblEyMHBaX1dNQUhtZWFYSG0zVkxMUUVRckc5WVR5cjh4VDcxZnVSb3BjSm95cDdTcw?oc=5",
       "region": "africa",
       "age": "Tue 19:01"
-    },
-    {
-      "title": "Nigerian-Born Fintech Infra Startup Blaaiz Acquires Toronto-Based Knit",
-      "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/22/blaaiz-acquires-knit-stablecoin-infrastructure/",
-      "region": "africa",
-      "age": "Tue 17:30"
     },
     {
       "title": "KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market",
@@ -67,7 +67,7 @@
       "age": "Mon 15:00"
     }
   ],
-  "digest": "• AI in African tech in 2026 – lots of noise, but who is actually making money? — Disrupt Africa\n• Blaaiz acquires Canadian stablecoin infrastructure fintech Knit — The Condia\n• Nigerian-Born Fintech Infra Startup Blaaiz Acquires Toronto-Based Knit — WeeTracker\n• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• KCB completes Pesapal stake acquisition to build an end-to-end East African payments stack — Techpoint Africa\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch\n• Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI — Crunchbase News",
+  "digest": "• KCB completes acquisition of payments firm Pesapal stake — TechCabal\n• AI in African tech in 2026 – lots of noise, but who is actually making money? — Disrupt Africa\n• Blaaiz acquires Canadian stablecoin infrastructure fintech Knit — The Condia\n• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• KCB completes Pesapal stake acquisition to build an end-to-end East African payments stack — Techpoint Africa\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch\n• Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
