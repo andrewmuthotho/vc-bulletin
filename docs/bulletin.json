@@ -1,8 +1,15 @@
 {
   "date_label": "Thu 24 Dec",
-  "updated": "12:27 EAT, Thu 24 Dec 2026",
+  "updated": "13:57 EAT, Thu 24 Dec 2026",
   "count": 9,
   "items": [
+    {
+      "title": "From $170M Peak to $3M Fire Sale: 54gene Founder Drops Fight against Investors over Biobank",
+      "source": "Launch Base Africa",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDRJeGhFTGg0YUp6QzNWVXAxbHptOGRSUlVFZlRJNDdUNXRmcWlPVGtaNHozWnJ0XzFkcS1kTHRBZ3pDVmNPeHJERFhNaUlGZFcwSEM5TmY1alR3bUEwS2EwQkl3SEJHUzREaS1iYWxUOVZ2blJZRHo3VDZDT2FFYU14ajJVZ2NjeTJaYWNHYU9ub2ctZ3V5ZUlLN0pxZ3NLdDFnR09GU1BRZjJ3MUFOVEhMZjVLM0tjeU5KVWlrSkhreHFkRWxlSg?oc=5",
+      "region": "africa",
+      "age": "Thu 08:30"
+    },
     {
       "title": "FG-backed iDICE Startup Bridge awards ₦66.5 Million in grants to five founders at National Demo Day",
       "source": "The Condia",
@@ -39,13 +46,6 @@
       "age": "Tue 09:00"
     },
     {
-      "title": "Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers",
-      "source": "TechCabal",
-      "link": "https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/",
-      "region": "africa",
-      "age": "Mon 17:24"
-    },
-    {
       "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
       "source": "Crunchbase News",
       "link": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
@@ -67,7 +67,7 @@
       "age": "Tue 00:41"
     }
   ],
-  "digest": "• FG-backed iDICE Startup Bridge awards ₦66.5 Million in grants to five founders at National Demo Day — The Condia\n• KCB completes acquisition of payments firm Pesapal stake — TechCabal\n• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• KCB completes Pesapal stake acquisition to build an end-to-end East African payments stack — Techpoint Africa\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers — TechCabal\n• These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 — Crunchbase News\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch",
+  "digest": "• From $170M Peak to $3M Fire Sale: 54gene Founder Drops Fight against Investors over Biobank — Launch Base Africa\n• FG-backed iDICE Startup Bridge awards ₦66.5 Million in grants to five founders at National Demo Day — The Condia\n• KCB completes acquisition of payments firm Pesapal stake — TechCabal\n• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• KCB completes Pesapal stake acquisition to build an end-to-end East African payments stack — Techpoint Africa\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 — Crunchbase News\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
