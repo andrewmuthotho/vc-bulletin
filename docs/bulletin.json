@@ -1,6 +1,6 @@
 {
   "date_label": "Sat 26 Dec",
-  "updated": "12:07 EAT, Sat 26 Dec 2026",
+  "updated": "13:39 EAT, Sat 26 Dec 2026",
   "count": 9,
   "items": [
     {
@@ -9,13 +9,6 @@
       "link": "https://launchbaseafrica.com/2026/12/24/from-170m-peak-to-3m-fire-sale-54gene-founder-drops-fight-against-investors-over-biobank/?utm_source=rss&utm_medium=rss&utm_campaign=from-170m-peak-to-3m-fire-sale-54gene-founder-drops-fight-against-investors-over-biobank",
       "region": "africa",
       "age": "Thu 08:30"
-    },
-    {
-      "title": "FG-backed iDICE Startup Bridge awards ₦66.5 Million in grants to five founders at National Demo Day",
-      "source": "The Condia",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWNZQncxTzhkRUFpYzlSRWxGaWNsTkxUQVh2dEtBX1NRSzNCbXVyeG85RTNKZ182VlNKRHdxRzctS0lYMFFWdlJLSjhnU01Rb0MwYmc3aENpUmhoNllyXy1nOE5RcGlKLW1XT3NEUUJQX0ljbFA5ODJCcEo4YUVUMlNFVklRZVdlZmFyQVBDbmYwUDBsN1BjaHpHT3BZWTI1Qi1KVVRFWWJ3aDBJZmNMek9jZm5RTXlYd2FTWQ?oc=5",
-      "region": "africa",
-      "age": "Wed 13:06"
     },
     {
       "title": "KCB completes acquisition of payments firm Pesapal stake",
@@ -37,6 +30,13 @@
       "link": "https://disruptafrica.com/2026/12/22/5-of-the-best-african-accelerator-programmes-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-of-the-best-african-accelerator-programmes-in-2026",
       "region": "africa",
       "age": "Tue 09:00"
+    },
+    {
+      "title": "12 African startups that stood out in 2026",
+      "source": "Disrupt Africa",
+      "link": "https://disruptafrica.com/2026/12/21/12-african-startups-that-stood-out-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=12-african-startups-that-stood-out-in-2026",
+      "region": "africa",
+      "age": "Mon 09:00"
     },
     {
       "title": "After a 3.35x Exit, Algeria’s State VC Is Tripling to $53M to Plug the Series B Gap",
@@ -67,7 +67,7 @@
       "age": "Tue 00:41"
     }
   ],
-  "digest": "• From $170M Peak to $3M Fire Sale: 54gene Founder Drops Fight against Investors over Biobank — Launch Base Africa\n• FG-backed iDICE Startup Bridge awards ₦66.5 Million in grants to five founders at National Demo Day — The Condia\n• KCB completes acquisition of payments firm Pesapal stake — TechCabal\n• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• After a 3.35x Exit, Algeria’s State VC Is Tripling to $53M to Plug the Series B Gap — Launch Base Africa\n• These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 — Crunchbase News\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch",
+  "digest": "• From $170M Peak to $3M Fire Sale: 54gene Founder Drops Fight against Investors over Biobank — Launch Base Africa\n• KCB completes acquisition of payments firm Pesapal stake — TechCabal\n• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• 12 African startups that stood out in 2026 — Disrupt Africa\n• After a 3.35x Exit, Algeria’s State VC Is Tripling to $53M to Plug the Series B Gap — Launch Base Africa\n• These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 — Crunchbase News\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
