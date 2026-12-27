@@ -1,6 +1,6 @@
 {
-  "date_label": "Sat 26 Dec",
-  "updated": "14:18 EAT, Sat 26 Dec 2026",
+  "date_label": "Sun 27 Dec",
+  "updated": "12:29 EAT, Sun 27 Dec 2026",
   "count": 9,
   "items": [
     {
@@ -13,7 +13,7 @@
     {
       "title": "From $170M Peak to $3M Fire Sale: 54gene Founder Drops Fight against Investors over Biobank",
       "source": "Launch Base Africa",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDRJeGhFTGg0YUp6QzNWVXAxbHptOGRSUlVFZlRJNDdUNXRmcWlPVGtaNHozWnJ0XzFkcS1kTHRBZ3pDVmNPeHJERFhNaUlGZFcwSEM5TmY1alR3bUEwS2EwQkl3SEJHUzREaS1iYWxUOVZ2blJZRHo3VDZDT2FFYU14ajJVZ2NjeTJaYWNHYU9ub2ctZ3V5ZUlLN0pxZ3NLdDFnR09GU1BRZjJ3MUFOVEhMZjVLM0tjeU5KVWlrSkhreHFkRWxlSg?oc=5",
+      "link": "https://launchbaseafrica.com/2026/12/24/from-170m-peak-to-3m-fire-sale-54gene-founder-drops-fight-against-investors-over-biobank/?utm_source=rss&utm_medium=rss&utm_campaign=from-170m-peak-to-3m-fire-sale-54gene-founder-drops-fight-against-investors-over-biobank",
       "region": "africa",
       "age": "Thu 08:30"
     },
@@ -23,6 +23,13 @@
       "link": "https://techcabal.com/2026/12/23/kcb-group-acquires-pesapal-stake/",
       "region": "africa",
       "age": "Wed 12:13"
+    },
+    {
+      "title": "AI in African tech in 2026 – lots of noise, but who is actually making money?",
+      "source": "Disrupt Africa",
+      "link": "https://disruptafrica.com/2026/12/23/ai-in-african-tech-in-2026-lots-of-noise-but-who-is-actually-making-money/?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-african-tech-in-2026-lots-of-noise-but-who-is-actually-making-money",
+      "region": "africa",
+      "age": "Wed 09:00"
     },
     {
       "title": "KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market",
@@ -37,13 +44,6 @@
       "link": "https://disruptafrica.com/2026/12/22/5-of-the-best-african-accelerator-programmes-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-of-the-best-african-accelerator-programmes-in-2026",
       "region": "africa",
       "age": "Tue 09:00"
-    },
-    {
-      "title": "12 African startups that stood out in 2026",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/21/12-african-startups-that-stood-out-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=12-african-startups-that-stood-out-in-2026",
-      "region": "africa",
-      "age": "Mon 09:00"
     },
     {
       "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
@@ -67,7 +67,7 @@
       "age": "Tue 00:41"
     }
   ],
-  "digest": "• 54gene founder Abasi Ene-Obong drops legal fight, names investors controlling 100,000 Nigerians' DNA — Techpoint Africa\n• From $170M Peak to $3M Fire Sale: 54gene Founder Drops Fight against Investors over Biobank — Launch Base Africa\n• KCB completes acquisition of payments firm Pesapal stake — TechCabal\n• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• 12 African startups that stood out in 2026 — Disrupt Africa\n• These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 — Crunchbase News\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch",
+  "digest": "• 54gene founder Abasi Ene-Obong drops legal fight, names investors controlling 100,000 Nigerians' DNA — Techpoint Africa\n• From $170M Peak to $3M Fire Sale: 54gene Founder Drops Fight against Investors over Biobank — Launch Base Africa\n• KCB completes acquisition of payments firm Pesapal stake — TechCabal\n• AI in African tech in 2026 – lots of noise, but who is actually making money? — Disrupt Africa\n• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 — Crunchbase News\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
