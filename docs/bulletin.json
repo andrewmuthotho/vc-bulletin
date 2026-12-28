@@ -1,21 +1,28 @@
 {
-  "date_label": "Sun 27 Dec",
-  "updated": "14:28 EAT, Sun 27 Dec 2026",
-  "count": 9,
+  "date_label": "Mon 28 Dec",
+  "updated": "13:25 EAT, Mon 28 Dec 2026",
+  "count": 8,
   "items": [
+    {
+      "title": "Development Banks are now leading African startup funding rounds",
+      "source": "The Condia",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43Z2hEZWxzOGpzSWxGdmJGTkRlUEM5OFhSTW91U3M2aVFUUXl0RFBYQk5od3pLNWNvSUY1VnN6YzZ5UTdUY1UwYXVjY2I0dTZhLTRpWFBoaDlfalNYZGhzRzFrWlBLU3ZkeWJQcXJvUUYweFJlT3p3M1c5YV8?oc=5",
+      "region": "africa",
+      "age": "Sun 22:24"
+    },
+    {
+      "title": "Kenya Revenue Authority seeks $32.1m in extra VAT from M-KOPA on contested finance income",
+      "source": "Techpoint Africa",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PMDNaSldJOEgtWnR4c3E3TW81TTUzX2FZeXpDOUFOa0ZJVklPaVp6aXJmNzhHX2hnS1BVd1A2VlQ2eEhMb3M4Sno1aEpDeTBmV3pKc3Rlb2Yxa0VlalJ5VUFB?oc=5",
+      "region": "africa",
+      "age": "Sun 22:23"
+    },
     {
       "title": "54gene founder Abasi Ene-Obong drops legal fight, names investors controlling 100,000 Nigerians' DNA",
       "source": "Techpoint Africa",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02SEJiUWJua2xWNU5sbHZRdkVaaUVtU2M2VjFqS05lQlMtZG1zdFNwWjV1VTF5SlJydXVxbllodmFPdXBGeTZTWmdfV1NqZEVwTVV4UGdCdE04QnFWWVNHNDd5aXk3TkhiYWc?oc=5",
       "region": "africa",
       "age": "Sat 10:32"
-    },
-    {
-      "title": "From $170M Peak to $3M Fire Sale: 54gene Founder Drops Fight against Investors over Biobank",
-      "source": "Launch Base Africa",
-      "link": "https://launchbaseafrica.com/2026/12/24/from-170m-peak-to-3m-fire-sale-54gene-founder-drops-fight-against-investors-over-biobank/?utm_source=rss&utm_medium=rss&utm_campaign=from-170m-peak-to-3m-fire-sale-54gene-founder-drops-fight-against-investors-over-biobank",
-      "region": "africa",
-      "age": "Thu 08:30"
     },
     {
       "title": "KCB completes acquisition of payments firm Pesapal stake",
@@ -39,13 +46,6 @@
       "age": "Tue 14:36"
     },
     {
-      "title": "5 of the best African accelerator programmes in 2026",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/22/5-of-the-best-african-accelerator-programmes-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-of-the-best-african-accelerator-programmes-in-2026",
-      "region": "africa",
-      "age": "Tue 09:00"
-    },
-    {
       "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
       "source": "Crunchbase News",
       "link": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
@@ -60,14 +60,14 @@
       "age": "Tue 15:00"
     },
     {
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "source": "TechCrunch",
-      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "region": "global",
-      "age": "Tue 00:41"
+      "title": "",
+      "source": "",
+      "link": "",
+      "region": "",
+      "age": ""
     }
   ],
-  "digest": "• 54gene founder Abasi Ene-Obong drops legal fight, names investors controlling 100,000 Nigerians' DNA — Techpoint Africa\n• From $170M Peak to $3M Fire Sale: 54gene Founder Drops Fight against Investors over Biobank — Launch Base Africa\n• KCB completes acquisition of payments firm Pesapal stake — TechCabal\n• AI in African tech in 2026 – lots of noise, but who is actually making money? — Disrupt Africa\n• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• 5 of the best African accelerator programmes in 2026 — Disrupt Africa\n• These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 — Crunchbase News\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News\n• Less diligence, smaller stakes — how VC has changed in the last decade — TechCrunch",
+  "digest": "• Development Banks are now leading African startup funding rounds — The Condia\n• Kenya Revenue Authority seeks $32.1m in extra VAT from M-KOPA on contested finance income — Techpoint Africa\n• 54gene founder Abasi Ene-Obong drops legal fight, names investors controlling 100,000 Nigerians' DNA — Techpoint Africa\n• KCB completes acquisition of payments firm Pesapal stake — TechCabal\n• AI in African tech in 2026 – lots of noise, but who is actually making money? — Disrupt Africa\n• KCB Completes PesaPal Stake Acquisition in Push Into Africa’s Digital Payments Market — TechMoran\n• These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 — Crunchbase News\n• 5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
