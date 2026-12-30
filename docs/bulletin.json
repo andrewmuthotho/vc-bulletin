@@ -1,8 +1,15 @@
 {
-  "date_label": "Tue 29 Dec",
-  "updated": "16:08 EAT, Tue 29 Dec 2026",
-  "count": 8,
+  "date_label": "Wed 30 Dec",
+  "updated": "12:55 EAT, Wed 30 Dec 2026",
+  "count": 9,
   "items": [
+    {
+      "title": "Zane Africa raises ₦100M to scale productive asset financing in South-South Nigeria",
+      "source": "The Condia",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uY2diWHVjd0FJUU9QdFdHX1ZJdE04ZXZuMWt1NjBLTG56SmtyY1plYmt1cGw3eU9tZE9WLWRrdVM5aFdPOVg3VlFRNWlSVVVhU3dGeGxtT3c3anBuZ3BfV2hST3JvVGFsamxrSlFWWQ?oc=5",
+      "region": "africa",
+      "age": "Wed 00:37"
+    },
     {
       "title": "Two bands, three recipients: The math behind MTN’s ₦754 billion Mafab deal",
       "source": "TechCabal",
@@ -25,13 +32,6 @@
       "age": "Mon 14:09"
     },
     {
-      "title": "Borrowed growth: inside Africa’s startup debt boom",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/28/borrowed-growth-inside-africas-startup-debt-boom/?utm_source=rss&utm_medium=rss&utm_campaign=borrowed-growth-inside-africas-startup-debt-boom",
-      "region": "africa",
-      "age": "Mon 09:00"
-    },
-    {
       "title": "Development Banks are now leading African startup funding rounds",
       "source": "The Condia",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43Z2hEZWxzOGpzSWxGdmJGTkRlUEM5OFhSTW91U3M2aVFUUXl0RFBYQk5od3pLNWNvSUY1VnN6YzZ5UTdUY1UwYXVjY2I0dTZhLTRpWFBoaDlfalNYZGhzRzFrWlBLU3ZkeWJQcXJvUUYweFJlT3p3M1c5YV8?oc=5",
@@ -46,28 +46,28 @@
       "age": "Sun 22:23"
     },
     {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "region": "global",
+      "age": "Wed 02:23"
+    },
+    {
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "region": "global",
+      "age": "Tue 22:44"
+    },
+    {
       "title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
       "source": "Crunchbase News",
       "link": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
       "region": "global",
       "age": "Tue 15:00"
-    },
-    {
-      "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
-      "region": "global",
-      "age": "Mon 15:00"
-    },
-    {
-      "title": "",
-      "source": "",
-      "link": "",
-      "region": "",
-      "age": ""
     }
   ],
-  "digest": "• Two bands, three recipients: The math behind MTN’s ₦754 billion Mafab deal — TechCabal\n• 10 of Africa’s biggest recent startup failures – and why Kenya dominates the list — Disrupt Africa\n• MTN Nigeria to pay $540 million for MAFAB’s spectrum — TechCabal\n• Borrowed growth: inside Africa’s startup debt boom — Disrupt Africa\n• Development Banks are now leading African startup funding rounds — The Condia\n• Kenya Revenue Authority seeks $32.1m in extra VAT from M-KOPA on contested finance income — Techpoint Africa\n• The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance — Crunchbase News\n• From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026 — Crunchbase News",
+  "digest": "• Zane Africa raises ₦100M to scale productive asset financing in South-South Nigeria — The Condia\n• Two bands, three recipients: The math behind MTN’s ₦754 billion Mafab deal — TechCabal\n• 10 of Africa’s biggest recent startup failures – and why Kenya dominates the list — Disrupt Africa\n• MTN Nigeria to pay $540 million for MAFAB’s spectrum — TechCabal\n• Development Banks are now leading African startup funding rounds — The Condia\n• Kenya Revenue Authority seeks $32.1m in extra VAT from M-KOPA on contested finance income — Techpoint Africa\n• We dug, we pestered, we published: our favorite scoops of 2026 — TechCrunch\n• SpaceX made Future Ventures’ investors a lot of money. Now they want more. — TechCrunch\n• The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
