@@ -1,14 +1,35 @@
 {
-  "date_label": "Thu 31 Dec",
-  "updated": "15:45 EAT, Thu 31 Dec 2026",
+  "date_label": "Fri 01 Jan",
+  "updated": "13:17 EAT, Fri 01 Jan 2027",
   "count": 9,
   "items": [
     {
-      "title": "All The Moments African Tech Would Rather Leave Behind In 2026",
+      "title": "Why Africa’s startup funding system needs angel investors to take the first risk",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/12/31/angel-investors-africa-funding-landscape/",
+      "region": "africa",
+      "age": "Thu 17:34"
+    },
+    {
+      "title": "Where African tech investors will put their money in 2027",
+      "source": "TechCabal",
+      "link": "https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/",
+      "region": "africa",
+      "age": "Thu 16:02"
+    },
+    {
+      "title": "All The Stuff African Tech Would Rather Leave Behind In 2026",
       "source": "WeeTracker",
       "link": "https://weetracker.com/2026/12/31/african-tech-2026-hall-of-shame-startups-breaches-fraud/",
       "region": "africa",
       "age": "Thu 15:02"
+    },
+    {
+      "title": "The 10 African startups that raised the most money in 2026",
+      "source": "The Condia",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iQVA2YXk3TXdFUkprT19qS2ZQU3VQOWlpU3ZVbjFKZml6Q2JpNkN3cGo2RTRRVklOYXRwbXVhN09Ed3VYblhsem1rM1QySjBjekxJT1JCT3JHRW9leGN6RVA1UEFiYU1fT2NMVERnRQ?oc=5",
+      "region": "africa",
+      "age": "Thu 14:53"
     },
     {
       "title": "Nigerian Asset Financing Startup Zane Africa Secures USD 71.7 K Debt Facility",
@@ -18,32 +39,11 @@
       "age": "Thu 14:26"
     },
     {
-      "title": "12 African tech startups to watch in 2027",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/31/12-african-tech-startups-to-watch-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=12-african-tech-startups-to-watch-in-2027",
+      "title": "iSchool secures further funding from Abu Dhabi’s Hub71 after $4.5 million raise in 2023",
+      "source": "The Condia",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UT3lVRTM2cm9FMGpKRTY4WWlKOXY5LUw3OXQ0VDNhMWl4cTNadkx0X2Z1NXJJU0pfX2ZhU244X0N1TnZnZFJ2SjBYSHl2cVlMdnpfNzJkVQ?oc=5",
       "region": "africa",
-      "age": "Thu 09:00"
-    },
-    {
-      "title": "Equity Expands Digital Payments Across Three African Markets as Regional Network Grows",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/30/equity-expands-digital-payments-across-three-african-markets-as-regional-network-grows/",
-      "region": "africa",
-      "age": "Wed 17:52"
-    },
-    {
-      "title": "Kenya and Ghana lead year of record IPOs in Africa",
-      "source": "TechMoran",
-      "link": "https://techmoran.com/2026/12/30/kenya-and-ghana-lead-year-of-record-ipos-in-africa/",
-      "region": "africa",
-      "age": "Wed 17:48"
-    },
-    {
-      "title": "How I failed the African tech ecosystem (a hit piece, by its subject)",
-      "source": "Disrupt Africa",
-      "link": "https://disruptafrica.com/2026/12/30/how-i-failed-the-african-tech-ecosystem-a-hit-piece-by-its-subject/?utm_source=rss&utm_medium=rss&utm_campaign=how-i-failed-the-african-tech-ecosystem-a-hit-piece-by-its-subject",
-      "region": "africa",
-      "age": "Wed 09:00"
+      "age": "Thu 13:36"
     },
     {
       "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
@@ -67,19 +67,18 @@
       "age": "Tue 15:00"
     }
   ],
-  "digest": "• All The Moments African Tech Would Rather Leave Behind In 2026 — WeeTracker\n• Nigerian Asset Financing Startup Zane Africa Secures USD 71.7 K Debt Facility — WeeTracker\n• 12 African tech startups to watch in 2027 — Disrupt Africa\n• Equity Expands Digital Payments Across Three African Markets as Regional Network Grows — TechMoran\n• Kenya and Ghana lead year of record IPOs in Africa — TechMoran\n• How I failed the African tech ecosystem (a hit piece, by its subject) — Disrupt Africa\n• Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom — Crunchbase News\n• SpaceX made Future Ventures’ investors a lot of money. Now they want more. — TechCrunch\n• The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance — Crunchbase News",
+  "digest": "• Why Africa’s startup funding system needs angel investors to take the first risk — TechCabal\n• Where African tech investors will put their money in 2027 — TechCabal\n• All The Stuff African Tech Would Rather Leave Behind In 2026 — WeeTracker\n• The 10 African startups that raised the most money in 2026 — The Condia\n• Nigerian Asset Financing Startup Zane Africa Secures USD 71.7 K Debt Facility — WeeTracker\n• iSchool secures further funding from Abu Dhabi’s Hub71 after $4.5 million raise in 2023 — The Condia\n• Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom — Crunchbase News\n• SpaceX made Future Ventures’ investors a lot of money. Now they want more. — TechCrunch\n• The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance — Crunchbase News",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
+    "Techpoint Africa",
     "WeeTracker",
     "TechMoran",
+    "Launch Base Africa",
+    "The Condia",
     "Africa: The Big Deal",
     "TechCrunch",
     "Crunchbase News"
   ],
-  "sources_failed": [
-    "Techpoint Africa",
-    "Launch Base Africa",
-    "The Condia"
-  ]
+  "sources_failed": []
 }
