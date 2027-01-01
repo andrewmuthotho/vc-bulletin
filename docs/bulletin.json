@@ -1,8 +1,15 @@
 {
   "date_label": "Fri 01 Jan",
-  "updated": "14:53 EAT, Fri 01 Jan 2027",
+  "updated": "16:15 EAT, Fri 01 Jan 2027",
   "count": 9,
   "items": [
+    {
+      "title": "African Startups Raised $2.74bn in 2026—but Three Companies Took a Quarter of It",
+      "source": "Launch Base Africa",
+      "link": "https://launchbaseafrica.com/2027/01/01/african-startups-raised-2-74bn-in-2026-but-three-companies-took-a-quarter-of-it/?utm_source=rss&utm_medium=rss&utm_campaign=african-startups-raised-2-74bn-in-2026-but-three-companies-took-a-quarter-of-it",
+      "region": "africa",
+      "age": "Fri 08:30"
+    },
     {
       "title": "Why Africa’s startup funding system needs angel investors to take the first risk",
       "source": "TechCabal",
@@ -32,13 +39,6 @@
       "age": "Thu 14:53"
     },
     {
-      "title": "Nigerian Asset Financing Startup Zane Africa Secures USD 71.7 K Debt Facility",
-      "source": "WeeTracker",
-      "link": "https://weetracker.com/2026/12/31/zane-africa-100m-debt-facility-asset-financing/",
-      "region": "africa",
-      "age": "Thu 14:26"
-    },
-    {
       "title": "iSchool secures further funding from Abu Dhabi’s Hub71 after $4.5 million raise in 2023",
       "source": "The Condia",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UT3lVRTM2cm9FMGpKRTY4WWlKOXY5LUw3OXQ0VDNhMWl4cTNadkx0X2Z1NXJJU0pfX2ZhU244X0N1TnZnZFJ2SjBYSHl2cVlMdnpfNzJkVQ?oc=5",
@@ -53,21 +53,21 @@
       "age": "Wed 15:00"
     },
     {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "TechCrunch",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "region": "global",
+      "age": "Wed 02:23"
+    },
+    {
       "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
       "source": "TechCrunch",
       "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
       "region": "global",
       "age": "Tue 22:44"
-    },
-    {
-      "title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
-      "source": "Crunchbase News",
-      "link": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
-      "region": "global",
-      "age": "Tue 15:00"
     }
   ],
-  "digest": "• Why Africa’s startup funding system needs angel investors to take the first risk — TechCabal\n• Where African tech investors will put their money in 2027 — TechCabal\n• All The Stuff African Tech Would Rather Leave Behind In 2026 — WeeTracker\n• The 10 African startups that raised the most money in 2026 — The Condia\n• Nigerian Asset Financing Startup Zane Africa Secures USD 71.7 K Debt Facility — WeeTracker\n• iSchool secures further funding from Abu Dhabi’s Hub71 after $4.5 million raise in 2023 — The Condia\n• Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom — Crunchbase News\n• SpaceX made Future Ventures’ investors a lot of money. Now they want more. — TechCrunch\n• The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance — Crunchbase News",
+  "digest": "• African Startups Raised $2.74bn in 2026—but Three Companies Took a Quarter of It — Launch Base Africa\n• Why Africa’s startup funding system needs angel investors to take the first risk — TechCabal\n• Where African tech investors will put their money in 2027 — TechCabal\n• All The Stuff African Tech Would Rather Leave Behind In 2026 — WeeTracker\n• The 10 African startups that raised the most money in 2026 — The Condia\n• iSchool secures further funding from Abu Dhabi’s Hub71 after $4.5 million raise in 2023 — The Condia\n• Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom — Crunchbase News\n• We dug, we pestered, we published: our favorite scoops of 2026 — TechCrunch\n• SpaceX made Future Ventures’ investors a lot of money. Now they want more. — TechCrunch",
   "sources_ok": [
     "Disrupt Africa",
     "TechCabal",
